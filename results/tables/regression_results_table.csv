@@ -1,0 +1,11 @@
+,test_r2,test_r2,test_mae,test_mae,test_rmse,test_rmse
+scenario,A: attributes,B: attributes + position,A: attributes,B: attributes + position,A: attributes,B: attributes + position
+model,,,,,,
+Mean baseline,-0.0,-0.0,5.443,5.443,6.951,6.951
+Linear,0.904,0.925,1.696,1.485,2.149,1.903
+Ridge,0.904,0.925,1.697,1.487,2.15,1.904
+Lasso,0.904,0.925,1.697,1.487,2.151,1.904
+DecisionTree,0.94,0.939,1.301,1.304,1.706,1.713
+RandomForest,0.979,0.98,0.778,0.763,1.009,0.985
+HistGB,0.984,0.99,0.671,0.545,0.887,0.708
+Linear per position,,0.998,,0.275,,0.324

@@ -1,0 +1,13 @@
+,mean,std
+Defending (6),0.2552,0.0054
+Passing (7),0.2161,0.0065
+Shooting (7),0.1309,0.0069
+Left Footed,0.0948,0.0033
+Dribbling (7),0.0379,0.0047
+Pace (3),0.0331,0.004
+Physical (5),0.0252,0.003
+Skill Moves,0.0117,0.0029
+Height,0.0059,0.003
+Age,0.0055,0.0028
+Weight,0.0055,0.0027
+Weak Foot,0.004,0.0023

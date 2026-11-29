@@ -1,0 +1,7 @@
+pair,n,cv_balanced_accuracy,top features → LB,top features → CB,top features → RB,top features → CM,top features → CDM,top features → CAM,top features → LW,top features → LM,top features → ST
+CB vs LB/RB,4737,0.946,"Crossing, Stamina, Dribbling, Acceleration","Heading Accuracy, Def Awareness, Jumping, Long Passing",,,,,,,
+LB vs RB,2189,0.94,"Left Footed, Def Awareness, Strength, Heading Accuracy",,"Jumping, Weight, Shot Power, Standing Tackle",,,,,,
+CDM vs CM,2869,0.825,,,,"Positioning, Vision, Dribbling, Finishing","Def Awareness, Sliding Tackle, Standing Tackle, Penalties",,,,
+CM vs CAM,2530,0.863,,,,"Interceptions, Standing Tackle, Long Passing, Ball Control",,"Finishing, Dribbling, Vision, Skill Moves",,,
+LM vs LW,1135,0.593,,,,,,,"Strength, Heading Accuracy, Agility, Ball Control","Jumping, Short Passing, Age, Standing Tackle",
+LW/RW vs ST,2568,0.91,,,,,,,"Crossing, Dribbling, Vision, Def Awareness",,"Positioning, Jumping, Finishing, Short Passing"

@@ -1,0 +1,58 @@
+                  rf_impurity  rf_permutation  mlp_permutation  mlp_permutation_std
+Crossing               0.0736          0.0971           0.1326               0.0060
+Left Footed            0.0493          0.0882           0.0984               0.0070
+Long Passing           0.0341          0.0238           0.0454               0.0063
+Vision                 0.0314          0.0149           0.0429               0.0039
+Interceptions          0.0328          0.0056           0.0383               0.0037
+Def Awareness          0.0314          0.0160           0.0380               0.0053
+Positioning            0.0417          0.0157           0.0379               0.0049
+Finishing              0.0315          0.0150           0.0316               0.0031
+Short Passing          0.0166          0.0033           0.0288               0.0030
+Sliding Tackle         0.0508          0.0181           0.0287               0.0045
+Heading Accuracy       0.0468          0.0344           0.0223               0.0025
+Dribbling              0.0207          0.0084           0.0199               0.0055
+Skill Moves            0.0063          0.0048           0.0137               0.0025
+Long Shots             0.0187          0.0089           0.0135               0.0043
+DEF                    0.0426          0.0169           0.0132               0.0028
+grouped permutation (MLP):
+                  mean     std
+Defending (6)  0.2552  0.0054
+Passing (7)    0.2161  0.0065
+Shooting (7)   0.1309  0.0069
+Left Footed    0.0948  0.0033
+Dribbling (7)  0.0379  0.0047
+Pace (3)       0.0331  0.0040
+Physical (5)   0.0252  0.0030
+Skill Moves    0.0117  0.0029
+Height         0.0059  0.0030
+Age            0.0055  0.0028
+Weight         0.0055  0.0027
+Weak Foot      0.0040  0.0023
+saved results/figures/fa_01_feature_importance.png
+                                subset                 model  n_features  cv_f1_mean  cv_acc_mean  f1_LB  f1_RB
+0                       6 main ratings   Logistic Regression           6       0.431        0.565  0.366  0.400
+1                       6 main ratings  HistGradientBoosting           6       0.431        0.561  0.355  0.407
+2        6 main + 6 physical/technical   Logistic Regression          12       0.502        0.625  0.758  0.663
+3        6 main + 6 physical/technical  HistGradientBoosting          12       0.505        0.626  0.757  0.656
+4                   29 detailed skills   Logistic Regression          29       0.499        0.632  0.497  0.485
+5                   29 detailed skills  HistGradientBoosting          29       0.495        0.632  0.463  0.483
+6   29 detailed + 6 physical/technical   Logistic Regression          35       0.561        0.690  0.830  0.804
+7   29 detailed + 6 physical/technical  HistGradientBoosting          35       0.564        0.695  0.824  0.801
+8                      all 41 features   Logistic Regression          41       0.564        0.691  0.830  0.800
+9                      all 41 features  HistGradientBoosting          41       0.567        0.695  0.822  0.796
+10          all 41 without Left Footed   Logistic Regression          40       0.504        0.635  0.517  0.508
+11          all 41 without Left Footed  HistGradientBoosting          40       0.497        0.633  0.476  0.494
+saved results/figures/fa_02_feature_subsets.png
+full 41-feature LogReg CV F1 0.564; 95% of it reached with k=35 (MI) / k=20 (RFE)
+top 10 by mutual information: ['Sliding Tackle', 'DEF', 'Def Awareness', 'Standing Tackle', 'Interceptions', 'Finishing', 'SHO', 'Positioning', 'Volleys', 'Long Shots']
+RFE: the 10 features eliminated last (rank 1 = kept longest): ['DEF', 'Positioning', 'PAS', 'Crossing', 'Finishing', 'SHO', 'Dribbling', 'DRI', 'Sliding Tackle', 'Def Awareness']
+Left Footed: mutual-information rank 35/41, RFE rank 20/41
+saved results/figures/fa_03_feature_selection.png
+          pair     n  cv_balanced_accuracy
+0  CB vs LB/RB  4737                 0.946
+1     LB vs RB  2189                 0.940
+2    CDM vs CM  2869                 0.825
+3    CM vs CAM  2530                 0.863
+4     LM vs LW  1135                 0.593
+5  LW/RW vs ST  2568                 0.910
+saved results/figures/fa_04_pairwise_coefficients.png

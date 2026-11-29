@@ -1,0 +1,9 @@
+,strict accuracy (11 classes),prediction is main OR listed alternative position,true position in top-2 predictions,correct line (defense / midfield / attack)
+Decision Tree,0.6042,0.7757,0.7579,0.8151
+k-NN,0.6849,0.8447,0.8278,0.8628
+Random Forest,0.7132,0.8666,0.8542,0.8793
+Logistic Regression,0.7055,0.8615,0.8501,0.8644
+HistGradientBoosting,0.7112,0.8602,0.8488,0.8736
+SVM (RBF),0.7036,0.8609,0.8583,0.8621
+"MLP (single network, seed 0)",0.709,0.8685,0.8567,0.8577
+MLP (5-seed ensemble),0.7157,0.8745,0.8593,0.8634

@@ -1,0 +1,2 @@
+mean_test_f1_macro,std_test_f1_macro,mean_train_f1_macro,mean_test_accuracy,std_test_accuracy,mean_train_accuracy,mean_test_balanced_accuracy,rank_test_f1_macro,mean_fit_time
+0.030603294182468665,2.446979693597141e-05,0.030603297894495934,0.20238284352660846,0.0001945583592361562,0.20238284352660846,0.09090909090909091,1,0.007519769668579102

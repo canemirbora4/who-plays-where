@@ -1,0 +1,31 @@
+model,k,cv_f1_mean,cv_f1_std
+Logistic Regression,1,0.1405,0.0064
+Logistic Regression,2,0.2767,0.0114
+Logistic Regression,3,0.3668,0.0093
+Logistic Regression,4,0.4158,0.0066
+Logistic Regression,5,0.4777,0.0122
+Logistic Regression,6,0.483,0.0112
+Logistic Regression,8,0.4955,0.0131
+Logistic Regression,10,0.5171,0.0108
+Logistic Regression,12,0.5269,0.0123
+Logistic Regression,15,0.5485,0.0081
+Logistic Regression,20,0.5516,0.01
+Logistic Regression,25,0.5584,0.0066
+Logistic Regression,30,0.5582,0.0064
+Logistic Regression,35,0.56,0.008
+Logistic Regression,41,0.562,0.0099
+HistGradientBoosting,1,0.1519,0.005
+HistGradientBoosting,2,0.2823,0.0063
+HistGradientBoosting,3,0.3677,0.0028
+HistGradientBoosting,4,0.4124,0.0088
+HistGradientBoosting,5,0.4811,0.0117
+HistGradientBoosting,6,0.4817,0.0072
+HistGradientBoosting,8,0.5008,0.0121
+HistGradientBoosting,10,0.5038,0.0109
+HistGradientBoosting,12,0.5116,0.0134
+HistGradientBoosting,15,0.5225,0.0078
+HistGradientBoosting,20,0.5332,0.0079
+HistGradientBoosting,25,0.5318,0.0078
+HistGradientBoosting,30,0.5314,0.0061
+HistGradientBoosting,35,0.5316,0.0097
+HistGradientBoosting,41,0.5304,0.0062

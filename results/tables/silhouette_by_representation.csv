@@ -1,0 +1,10 @@
+,silhouette_11_positions,silhouette_3_lines
+raw 41 features (standardised),0.0293,0.0894
+PCA · 2 components,-0.0135,0.0696
+PCA · 13 components (90% var.),0.0341,0.1009
+LDA · 2 components,0.0938,0.2533
+LDA · 10 components,0.0735,0.1482
+t-SNE · 2-D,0.0465,0.1756
+"UMAP · raw, 2-D",0.0302,0.1665
+MLP embedding · 128-D,0.152,0.1742
+"UMAP · MLP embedding, 2-D",0.1711,0.2069

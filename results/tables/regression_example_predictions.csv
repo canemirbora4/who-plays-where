@@ -1,0 +1,14 @@
+pid,Name,Position,OVR,predicted,abs_error,pct_error,group
+6232,Brian De Keersmaecker,CDM,67,66.99,0.01,0.02,random sample
+8530,Nico Ochojski,RB,65,65.02,0.02,0.03,random sample
+14959,Eva Kouache,RB,74,73.91,0.09,0.12,random sample
+4844,Dani Ojeda,LM,69,68.84,0.16,0.24,random sample
+7014,Michaël Barreto,LM,66,66.18,0.18,0.28,random sample
+14806,CeCe Kizer,LM,76,76.36,0.36,0.47,random sample
+12136,Sean McGurk,CAM,60,60.49,0.49,0.81,random sample
+6206,Harry Cornick,ST,67,67.52,0.52,0.77,random sample
+18,Antonio Rüdiger,CB,88,86.52,1.48,1.68,largest errors
+14385,Svenja Huth,RM,85,83.53,1.47,1.73,largest errors
+26,Neymar Jr,LW,87,85.58,1.42,1.63,largest errors
+73,John Stones,CB,85,83.58,1.42,1.67,largest errors
+14362,Mallory Swanson,LM,87,85.59,1.41,1.62,largest errors

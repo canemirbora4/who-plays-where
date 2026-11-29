@@ -1,0 +1,5 @@
+group,n,predicted LB (correct) %,predicted the mirror position %,predicted RB (correct) %
+"LB, left-footed",229,95.6,0.0,
+"LB, right-footed",38,0.0,71.1,
+"RB, left-footed",0,,,
+"RB, right-footed",281,,0.0,91.5

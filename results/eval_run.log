@@ -1,0 +1,118 @@
+                                   cv_f1_mean  cv_f1_std  cv_acc_mean  cv_acc_std  train_f1  test_accuracy  test_macro_f1  test_balanced_accuracy  test_macro_precision  test_macro_recall  test_top2_accuracy  test_top3_accuracy  test_roc_auc_ovr  test_macro_f1_std_over_seeds
+model                                                                                                                                                                                                                                                                             
+Majority baseline                       0.031      0.000        0.202       0.000     0.031          0.202          0.031                   0.091                 0.018              0.091               0.356               0.382             0.500                           NaN
+Decision Tree                           0.482      0.010        0.594       0.010     0.629          0.604          0.483                   0.492                 0.484              0.492               0.758               0.837             0.861                           NaN
+k-NN                                    0.511      0.011        0.664       0.009     1.000          0.685          0.533                   0.531                 0.567              0.531               0.827               0.899             0.904                           NaN
+Random Forest                           0.563      0.009        0.700       0.008     0.996          0.713          0.566                   0.573                 0.569              0.573               0.854               0.920             0.945                           NaN
+Logistic Regression                     0.564      0.011        0.691       0.009     0.585          0.706          0.576                   0.592                 0.576              0.592               0.850               0.919             0.951                           NaN
+HistGradientBoosting                    0.567      0.008        0.695       0.007     0.788          0.711          0.577                   0.586                 0.576              0.586               0.849               0.917             0.946                           NaN
+SVM (RBF)                               0.579      0.009        0.702       0.007     0.657          0.704          0.576                   0.586                 0.575              0.586               0.858               0.919             0.927                           NaN
+MLP (single network, 5-seed mean)       0.578      0.010        0.700       0.008     0.644          0.709          0.585                   0.601                 0.585              0.601               0.857               0.919             0.950                         0.004
+MLP (5-seed ensemble)                   0.585      0.012        0.706       0.010     0.649          0.716          0.594                   0.610                 0.594              0.610               0.859               0.921             0.952                           NaN
+saved results/figures/eval_01_model_comparison.png
+saved results/figures/eval_02_confusion_matrix.png
+largest confusions (% of true class):
+ LW  LM     21.1
+LM  LW     20.3
+RM  RW     19.3
+LM  RW     17.9
+CM  CDM    16.4
+RW  LW     16.0
+    RM     16.0
+RM  LW     15.1
+    LM     15.1
+LW  RW     14.5
+              precision  recall  f1-score   support
+CB                0.948   0.882     0.914   637.000
+LB                0.826   0.820     0.823   267.000
+RB                0.734   0.915     0.815   281.000
+CDM               0.666   0.758     0.709   289.000
+CM                0.761   0.713     0.736   428.000
+CAM               0.521   0.595     0.556   205.000
+LM                0.369   0.232     0.285   207.000
+RM                0.357   0.234     0.283   192.000
+LW                0.174   0.316     0.224    76.000
+RW                0.225   0.383     0.283    81.000
+ST                0.948   0.868     0.906   485.000
+accuracy          0.716   0.716     0.716     0.716
+macro avg         0.594   0.610     0.594  3148.000
+weighted avg      0.728   0.716     0.717  3148.000
+saved results/figures/eval_03_per_class_f1.png
+saved results/figures/eval_04_pr_curves.png
+                              strict accuracy (11 classes)  prediction is main OR listed alternative position  true position in top-2 predictions  correct line (defense / midfield / attack)
+Decision Tree                                        0.604                                              0.776                               0.758                                       0.815
+k-NN                                                 0.685                                              0.845                               0.828                                       0.863
+Random Forest                                        0.713                                              0.867                               0.854                                       0.879
+Logistic Regression                                  0.706                                              0.861                               0.850                                       0.864
+HistGradientBoosting                                 0.711                                              0.860                               0.849                                       0.874
+SVM (RBF)                                            0.704                                              0.861                               0.858                                       0.862
+MLP (single network, seed 0)                         0.709                                              0.868                               0.857                                       0.858
+MLP (5-seed ensemble)                                0.716                                              0.875                               0.859                                       0.863
+                                                   errors  share_of_errors_pct
+wide players among themselves (LM/RM/LW/RW)           274                 30.6
+attacking roles (wide / CAM / ST)                     189                 21.1
+central midfielders among themselves (CDM/CM/CAM)     178                 19.9
+defensive roles (CB / full back / CDM)                129                 14.4
+full back ↔ wide player                                51                  5.7
+left back ↔ right back                                 27                  3.0
+defense ↔ attack (far)                                  2                  0.2
+other                                                  45                  5.0
+saved results/figures/eval_05_error_analysis.png
+                                         errors  share_of_errors_pct
+exact mirror (LB↔RB, LM↔RM, LW↔RW)          107                 12.0
+other left ↔ right flip (e.g. LM→RW)         97                 10.8
+same flank, different role (e.g. LM→LW)     148                 16.5
+flank ↔ central                             299                 33.4
+central ↔ central                           244                 27.3
+                    n  predicted LB (correct) %  predicted the mirror position %  predicted RB (correct) %
+group                                                                                                     
+LB, left-footed   229                      95.6                              0.0                       NaN
+LB, right-footed   38                       0.0                             71.1                       NaN
+RB, left-footed     0                       NaN                              NaN                       NaN
+RB, right-footed  281                       NaN                              0.0                      91.5
+saved results/figures/eval_09_left_right.png
+                           Name  Gender  OVR Position Alternative positions                Team predicted  p(predicted)  p(true) 2nd guess  pred in alternatives
+pid                                                                                                                                                             
+0                 Kylian Mbappé    Male   91       ST                    LW         Real Madrid        LW          0.44     0.18        ST                  True
+5               Kevin De Bruyne    Male   90       CM                   CAM     Manchester City       CAM          0.55     0.25        CM                  True
+14362           Mallory Swanson  Female   87       LM                ST, LW   Chicago Red Stars        RW          0.34     0.10        LW                 False
+30                Heung Min Son    Male   87       ST                    LM               Spurs        LW          0.41     0.09        RW                 False
+14388               Clara Mateo  Female   85       RM               CAM, RW            Paris FC       CAM          0.45     0.05        LW                  True
+14385               Svenja Huth  Female   85       RM               CAM, RW       VfL Wolfsburg        RW          0.24     0.14        LW                  True
+14400                   Mariona  Female   84       LW                ST, LM             Arsenal       CAM          0.40     0.20        LW                 False
+82               Julián Álvarez    Male   84       ST                   CAM  Atlético de Madrid        LW          0.35     0.06       CAM                 False
+14417                Amel Majri  Female   84       LW                CM, LM                  OL        LB          0.59     0.10        LM                 False
+14424                     Marta  Female   84      CAM                ST, RM       Orlando Pride        RW          0.43     0.27       CAM                 False
+84              Federico Chiesa    Male   84       RW            LW, ST, RM           Liverpool        LW          0.38     0.18        LM                  True
+14430                Klara Bühl  Female   83       LM               CAM, LW   FC Bayern München        LW          0.34     0.09        RW                  True
+118            Yannick Carrasco    Male   83       LW                    LM           Al Shabab        LM          0.32     0.26        LW                  True
+129              Joško Gvardiol    Male   83       LB                    CB     Manchester City        CB          0.41     0.27        LB                  True
+182                Ángel Correa    Male   82       ST                    RM  Atlético de Madrid        LW          0.38     0.11        RW                 False
+195               Gabriel Jesus    Male   82       ST                                   Arsenal        LW          0.37     0.22        ST                 False
+212                Filip Kostić    Male   82       LM                LB, LW            Juventus        LB          0.52     0.16        LM                  True
+233                Fabian Schär    Male   82       CB                             Newcastle Utd       CDM          0.52     0.26        CB                 False
+14473           Gabriela García  Female   82      CDM                    CM  Atlético de Madrid        CM          0.51     0.15       CAM                  True
+14483  Sveindís Jane Jónsdóttir  Female   82       RW                LW, RM       VfL Wolfsburg        LW          0.31     0.31        RW                  True
+                                           test acc diff (final − model)  final right / model wrong  final wrong / model right  McNemar p (accuracy)  McNemar p Holm  CV macro-F1 diff (final − model)  corrected t p (CV macro-F1)  corrected t p Holm
+model                                                                                                                                                                                                                                                  
+Decision Tree                                                     0.1115                        528                        177                0.0000          0.0000                            0.1033                       0.0002              0.0014
+k-NN                                                              0.0308                        332                        235                0.0001          0.0003                            0.0746                       0.0002              0.0014
+Random Forest                                                     0.0025                        203                        195                0.7257          1.0000                            0.0225                       0.0186              0.0743
+Logistic Regression                                               0.0102                        142                        110                0.0506          0.2025                            0.0213                       0.0039              0.0194
+HistGradientBoosting                                              0.0044                        197                        183                0.5049          1.0000                            0.0179                       0.1265              0.2531
+SVM (RBF)                                                         0.0121                        110                         72                0.0059          0.0297                            0.0058                       0.2754              0.2754
+MLP (single network; McNemar uses seed 0)                         0.0067                         70                         49                0.0663          0.2025                            0.0071                       0.0198              0.0743
+After Holm correction (alpha 0.05) the final ensemble is
+  significantly more ACCURATE on the test set than: ['Decision Tree', 'k-NN', 'SVM (RBF)']
+  significantly better in CV macro-F1 than:          ['Decision Tree', 'k-NN', 'Logistic Regression']
+The five best other models are within 0.019 test macro-F1 of each other (0.566–0.585); the ensemble scores 0.594.
+saved results/figures/eval_06_validation_curves.png
+saved results/figures/eval_07_learning_curves.png
+LogReg sizes [ 1007  2518  5036  7554 10072] CV [0.504 0.541 0.555 0.557 0.563] train [0.753 0.629 0.605 0.595 0.588]
+RandomForest sizes [ 1007  2518  5036  7554 10072] CV [0.498 0.527 0.541 0.556 0.561] train [0.999 0.998 0.998 0.997 0.996]
+SVM sizes [ 1007  2518  5036  7554 10072] CV [0.531 0.557 0.561 0.574 0.579] train [0.819 0.734 0.691 0.677 0.666]
+               test_f1_mean  test_f1_std  pct_players_with_unstable_prediction  mean_agreement_with_majority_vote
+model                                                                                                            
+Decision Tree         0.442        0.005                                77.065                              0.680
+Random Forest         0.554        0.004                                28.526                              0.919
+saved results/figures/eval_08_bagging_variance.png

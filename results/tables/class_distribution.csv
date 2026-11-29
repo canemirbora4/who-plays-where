@@ -1,0 +1,12 @@
+Position,name,line,count,pct,train,test,male,female,left_footed_pct,mean_ovr,has_alt_pos_pct
+CB,Center Back,Defense,3185,20.2,2548,637,2924,261,23.6,67.2,27.2
+LB,Left Back,Defense,1333,8.5,1066,267,1214,119,88.4,66.4,53.4
+RB,Right Back,Defense,1404,8.9,1123,281,1281,123,1.0,66.5,58.3
+CDM,Defensive Mid,Midfield,1447,9.2,1158,289,1330,117,12.6,67.6,89.8
+CM,Central Mid,Midfield,2139,13.6,1711,428,1890,249,17.7,66.6,75.9
+CAM,Attacking Mid,Midfield,1024,6.5,819,205,961,63,23.5,67.1,84.7
+LM,Left Mid,Midfield,1035,6.6,828,207,968,67,27.8,67.0,100.0
+RM,Right Mid,Midfield,961,6.1,769,192,896,65,30.5,67.2,100.0
+LW,Left Wing,Attack,383,2.4,307,76,341,42,20.9,67.7,100.0
+RW,Right Wing,Attack,402,2.6,321,81,357,45,37.3,67.3,100.0
+ST,Striker,Attack,2425,15.4,1940,485,2183,242,14.7,66.9,33.5

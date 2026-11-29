@@ -1,0 +1,896 @@
+pid,Name,Gender,OVR,Position,Alternative positions,Team,predicted,p(predicted),p(true),2nd guess,pred in alternatives
+0,Kylian Mbappé,Male,91,ST,LW,Real Madrid,LW,0.439,0.175,ST,True
+5,Kevin De Bruyne,Male,90,CM,CAM,Manchester City,CAM,0.551,0.245,CM,True
+14362,Mallory Swanson,Female,87,LM,"ST, LW",Chicago Red Stars,RW,0.339,0.095,LW,False
+30,Heung Min Son,Male,87,ST,LM,Spurs,LW,0.411,0.085,RW,False
+14388,Clara Mateo,Female,85,RM,"CAM, RW",Paris FC,CAM,0.449,0.051,LW,True
+14385,Svenja Huth,Female,85,RM,"CAM, RW",VfL Wolfsburg,RW,0.239,0.141,LW,True
+14400,Mariona,Female,84,LW,"ST, LM",Arsenal,CAM,0.398,0.199,LW,False
+82,Julián Álvarez,Male,84,ST,CAM,Atlético de Madrid,LW,0.351,0.062,CAM,False
+14417,Amel Majri,Female,84,LW,"CM, LM",OL,LB,0.594,0.097,LM,False
+14424,Marta,Female,84,CAM,"ST, RM",Orlando Pride,RW,0.425,0.273,CAM,False
+84,Federico Chiesa,Male,84,RW,"LW, ST, RM",Liverpool,LW,0.381,0.181,LM,True
+14430,Klara Bühl,Female,83,LM,"CAM, LW",FC Bayern München,LW,0.336,0.094,RW,True
+118,Yannick Carrasco,Male,83,LW,LM,Al Shabab,LM,0.321,0.256,LW,True
+129,Joško Gvardiol,Male,83,LB,CB,Manchester City,CB,0.405,0.274,LB,True
+182,Ángel Correa,Male,82,ST,RM,Atlético de Madrid,LW,0.376,0.112,RW,False
+195,Gabriel Jesus,Male,82,ST,,Arsenal,LW,0.366,0.217,ST,False
+212,Filip Kostić,Male,82,LM,"LB, LW",Juventus,LB,0.517,0.165,LM,True
+233,Fabian Schär,Male,82,CB,,Newcastle Utd,CDM,0.522,0.258,CB,False
+14473,Gabriela García,Female,82,CDM,CM,Atlético de Madrid,CM,0.509,0.146,CAM,True
+14483,Sveindís Jane Jónsdóttir,Female,82,RW,"LW, RM",VfL Wolfsburg,LW,0.312,0.308,RW,True
+14523,Sofia Jakobsson,Female,81,LM,"RM, LW",San Diego Wave,RM,0.272,0.187,RW,True
+14539,Christen Press,Female,81,ST,LM,Angel City FC,LW,0.243,0.139,RW,False
+14528,Maya Le Tissier,Female,81,CB,RB,Manchester Utd,RB,0.389,0.177,LB,True
+14525,Ewelina Kamczyk,Female,81,CAM,"ST, RM",FC Fleury 91,RW,0.285,0.179,LW,False
+253,Rodrigo Bentancur,Male,81,CM,CDM,Spurs,CDM,0.479,0.349,CM,True
+14510,Niamh Charles,Female,81,LB,"RM, RB",Chelsea,RB,0.497,0.268,LB,True
+280,Andrej Kramarić,Male,81,ST,"CAM, CM",TSG Hoffenheim,CAM,0.376,0.24,ST,True
+14505,Nicole Anyomi,Female,81,ST,RW,Frankfurt,LW,0.332,0.138,RW,False
+14581,Lena Lattwein,Female,80,CDM,CM,VfL Wolfsburg,CM,0.45,0.374,CDM,True
+361,Jordan Henderson,Male,80,CDM,CM,Ajax,CM,0.464,0.215,CDM,True
+14552,Ane Azkona,Female,80,RM,"ST, RW",Athletic Club,RW,0.348,0.186,LW,True
+14562,Barbara Dunst,Female,80,CM,LM,Frankfurt,CDM,0.559,0.309,CM,False
+14568,Sanni Franssi,Female,80,ST,"CM, RW",Real Sociedad,LW,0.362,0.123,RW,False
+330,Yan Couto,Male,80,RM,"RB, RW",Borussia Dortmund,RB,0.544,0.16,RM,True
+14577,Sophia Kleinherne,Female,80,CB,RB,Frankfurt,RB,0.407,0.241,CB,True
+392,Sebastian Szymański,Male,80,CAM,RM,Fenerbahçe,RW,0.491,0.142,RM,False
+320,Fredrik Aursnes,Male,80,RB,"LB, LM",SL Benfica,CDM,0.399,0.12,CM,False
+496,Adam Marušić,Male,79,LB,RB,Latium,RB,0.699,0.106,LB,True
+428,Giacomo Bonaventura,Male,79,CAM,CM,Al Shabab,CM,0.402,0.331,CAM,True
+443,Sergiño Dest,Male,79,LB,RB,PSV,RB,0.438,0.137,RM,True
+445,Samuel Lino,Male,79,LM,"LB, LW",Atlético de Madrid,LW,0.264,0.204,RM,True
+455,Aritz Elustondo,Male,79,RB,CB,Real Sociedad,CB,0.598,0.128,RB,True
+458,Chris Führich,Male,79,LM,"LW, CAM",VfB Stuttgart,LW,0.397,0.308,LM,True
+14608,Sam Coffey,Female,79,CM,CDM,Portland Thorns,CDM,0.476,0.223,CM,True
+14605,Linda Caicedo,Female,79,LW,"CAM, LM",Real Madrid CF,RW,0.29,0.261,LW,False
+500,Callum McGregor,Male,79,CDM,CM,Celtic,CM,0.537,0.264,CDM,True
+524,Pape Matar Sarr,Male,79,CDM,CM,Spurs,CM,0.43,0.409,CDM,True
+538,Edin Višća,Male,79,RM,RW,Trabzonspor,LW,0.256,0.155,LM,False
+14657,Paula Tomás,Female,79,LB,,Aston Villa,RB,0.696,0.146,LB,False
+14656,Kateřina Svitková,Female,79,CAM,"LM, CM",Slavia Praha,RB,0.188,0.093,RW,False
+14647,Toni Payne,Female,79,RM,"LW, RW",Everton,RB,0.224,0.103,LB,False
+14629,Martina Lenzini,Female,79,RB,CB,Juventus,CB,0.512,0.152,RB,True
+14618,Louise Fleury,Female,79,LM,"RM, LW",FC Nantes,RW,0.338,0.156,RM,False
+485,Pierre Lees-Melou,Male,79,CDM,CM,Stade Brestois 29,CM,0.599,0.214,CDM,True
+14682,Kirsty Hanson,Female,78,LW,"RW, CAM, LM",Aston Villa,LM,0.221,0.152,CAM,True
+14687,Natalia Kuikka,Female,78,CB,RB,Chicago Red Stars,RB,0.342,0.238,CB,True
+14692,Savannah McCaskill,Female,78,CAM,CM,San Diego Wave,ST,0.524,0.119,CAM,False
+14697,Sonia Ouchene,Female,78,CAM,"LM, CM",Montpellier,CM,0.602,0.205,CAM,True
+14665,Sharon Beck,Female,78,CAM,CM,SV Werder Bremen,ST,0.302,0.108,RW,False
+689,Rodri,Male,78,LM,"RM, CAM, LW",Real Betis,CAM,0.461,0.047,RW,True
+579,Emiliano Buendía,Male,78,RM,"CAM, RW",Aston Villa,CAM,0.615,0.037,CM,True
+595,Oscar Dorley,Male,78,CDM,CM,Slavia Praha,LB,0.688,0.124,CDM,False
+710,Gabri Veiga,Male,78,CAM,CM,Al Ahli,CM,0.711,0.164,CAM,True
+14678,Svenja Fölmli,Female,78,ST,LW,SC Freiburg,RW,0.264,0.24,ST,False
+650,Solly March,Male,78,RM,"LM, RW",Brighton,LM,0.301,0.128,LB,True
+657,Mason Mount,Male,78,CM,CAM,Man Utd,CAM,0.523,0.19,CM,True
+819,Justin Kluivert,Male,77,CAM,LM,AFC Bournemouth,LW,0.339,0.021,LM,False
+929,Nicola Zalewski,Male,77,LM,"LB, RM, LW",AS Roma,RM,0.215,0.188,RB,True
+919,Vesga,Male,77,CM,CDM,Athletic Club,CDM,0.402,0.323,CM,True
+915,Bruma,Male,77,LM,"CAM, RW, LW",SC Braga,LW,0.39,0.328,LM,True
+842,Luis Milla,Male,77,CM,CDM,Getafe CF,CDM,0.533,0.31,CM,True
+840,Dwight McNeil,Male,77,LM,LW,Everton,RW,0.38,0.112,RM,False
+724,Kerem Aktürkoğlu,Male,77,LM,"CAM, LW",SL Benfica,LW,0.449,0.21,LM,True
+14758,Paige Nielsen,Female,77,CB,LB,Houston Dash,RB,0.551,0.231,CB,False
+810,Alex Iwobi,Male,77,RM,"LM, CM, RW",Fulham,CAM,0.342,0.122,CM,False
+789,Jota Silva,Male,77,RM,"ST, LM, RW",Nott'm Forest,LW,0.238,0.18,RW,False
+783,Niclas Eliasson,Male,77,RM,"LM, RW",AEK Athens,RW,0.396,0.337,RM,True
+773,Álvaro Djaló,Male,77,RM,"LM, CAM, RW",Athletic Club,LM,0.338,0.126,LW,True
+14723,Luana Bühler,Female,77,CB,,Spurs,RB,0.372,0.262,CB,False
+975,Geny Catamo,Male,76,RM,"RB, RW",Sporting CP,LM,0.274,0.185,RW,False
+953,Mourad Batna,Male,76,RM,RW,Al Fateh,RW,0.396,0.15,RM,True
+1025,Edgar,Male,76,CB,CDM,UD Almería,CDM,0.415,0.376,CB,True
+1018,Bryan Gil,Male,76,LM,"RM, LW",Girona FC,RW,0.571,0.056,RM,False
+1044,Luka Ivanušec,Male,76,LW,"CAM, LM",Feyenoord,CAM,0.652,0.089,CM,True
+1055,Ryan Kent,Male,76,LW,"CAM, RW, LM",Fenerbahçe,LM,0.3,0.296,LW,True
+1073,Tiago Silva,Male,76,CM,CAM,Vitória SC,CAM,0.43,0.295,CM,True
+1108,Youssouf Ndayishimiye,Male,76,CDM,"CM, CB",OGC Nice,CB,0.486,0.272,CDM,True
+1125,Beñat Prados,Male,76,CM,"CDM, CB",Athletic Club,CDM,0.736,0.151,CM,True
+1136,Pedro,Male,76,RW,"LW, RM",Latium,CAM,0.779,0.06,LW,False
+1157,Manor Solomon,Male,76,LM,LW,Leeds United,LW,0.385,0.284,LM,True
+14800,Julia Hickelsberger,Female,76,RW,RM,TSG Hoffenheim,RM,0.294,0.222,LM,True
+14806,CeCe Kizer,Female,76,LM,"ST, LW",Houston Dash,CAM,0.46,0.113,RW,False
+14809,Adriana,Female,76,LM,"RM, LW",Orlando Pride,RW,0.264,0.132,LW,False
+14817,Yuka Momiki,Female,76,RM,"CM, RW",Leicester City,LW,0.3,0.116,RW,False
+1056,Jakub Kiwior,Male,76,LB,CB,Arsenal,CB,0.641,0.166,LB,True
+14865,Aïrine Fontaine,Female,75,LM,LW,FC Fleury 91,RW,0.405,0.125,RM,False
+14861,Meggie Dougherty Howard,Female,75,CM,CDM,Angel City FC,CDM,0.67,0.229,CM,True
+14893,Lena Ostermeier,Female,75,LB,CB,SGS Essen,CB,0.396,0.031,CDM,True
+14888,Hinata Miyazawa,Female,75,LM,"CAM, LW",Manchester Utd,RW,0.247,0.211,LM,False
+14850,Inès Benyahia,Female,75,ST,CM,OL,CM,0.378,0.098,CAM,True
+14852,Mickaëlla Cardia,Female,75,LM,"RM, LW",Havre AC,RW,0.443,0.067,RM,False
+14881,Tyler Lussi,Female,75,RM,RW,NC Courage,RB,0.454,0.189,RM,False
+1411,Jaden Philogene,Male,75,LM,"RM, LW",Aston Villa,LW,0.366,0.264,LM,True
+1514,Steven Zuber,Male,75,ST,"CAM, LM",AEK Athens,RM,0.285,0.031,LM,False
+1306,Ander Guevara,Male,75,CM,CDM,D. Alavés,CDM,0.54,0.347,CM,True
+1205,Ethan Ampadu,Male,75,CB,CDM,Leeds United,CDM,0.599,0.19,CB,True
+1240,Alessio Castro-Montes,Male,75,RM,"LM, RB, RW",R. Union St.-G.,RB,0.595,0.061,LB,True
+1254,Santi Comesaña,Male,75,CM,CDM,Villarreal CF,CDM,0.647,0.203,CM,True
+1265,Leander Dendoncker,Male,75,CM,"CDM, CB",RSC Anderlecht,CDM,0.355,0.211,CM,True
+1268,Krépin Diatta,Male,75,RM,RW,AS Monaco,LM,0.374,0.168,LW,False
+1291,Mijat Gaćinović,Male,75,LM,"RM, LW",AEK Athens,CM,0.277,0.154,CAM,False
+1298,Cristo González,Male,75,ST,"CAM, LW",Arouca,CAM,0.363,0.268,ST,True
+1453,Romano Schmid,Male,75,CAM,"CM, ST",SV Werder Bremen,LW,0.263,0.133,LM,False
+1304,Cristian Guanca,Male,75,CAM,"RW, ST",Al Shabab,RW,0.335,0.083,RM,True
+1323,Atakan Karazor,Male,75,CDM,CM,VfB Stuttgart,CB,0.509,0.298,CDM,False
+1327,Rani Khedira,Male,75,CDM,CM,Union Berlin,CB,0.748,0.069,CDM,False
+1349,Robin Lod,Male,75,RM,"CM, CDM, RW",Minnesota United,CAM,0.457,0.121,LM,False
+1391,Bart Nieuwkoop,Male,75,RM,"LM, RB, RW",Feyenoord,RB,0.508,0.127,RM,True
+1407,Mathias Pereira Lage,Male,75,LW,LM,Stade Brestois 29,RM,0.383,0.088,LM,False
+1410,Lucas Pérez,Male,75,ST,CAM,RC Deportivo,RW,0.316,0.189,ST,False
+1429,Giovanni Reyna,Male,75,RM,"CAM, LM, RW",Borussia Dortmund,LW,0.454,0.055,CAM,False
+1430,Luis Rioja,Male,75,LM,"RM, LW",Valencia CF,RW,0.366,0.154,RM,False
+1446,Eduardo Salvio,Male,75,RW,RM,Lanús,LM,0.283,0.11,LW,False
+14918,Bernadette Amani,Female,74,CDM,CM,SD Eibar,RB,0.394,0.159,LB,False
+14921,Maike Berentzen,Female,74,LM,"RM, LW",SGS Essen,LB,0.411,0.119,CM,False
+14928,Cindy Caputo,Female,74,LM,"RM, LW",AS Saint Étienne,RW,0.401,0.127,RM,False
+14986,Brittany Ratcliffe,Female,74,LM,LW,Washington Spirit,ST,0.376,0.065,RW,False
+15009,Irina Uribe,Female,74,ST,LW,Levante Badalona,CAM,0.505,0.081,LW,False
+1885,Luis Henrique,Male,74,LM,LW,OM,RM,0.351,0.248,LM,False
+1825,Federico Redondo,Male,74,CM,CDM,Inter Miami CF,CDM,0.614,0.264,CM,True
+1687,Elseid Hysaj,Male,74,LB,RB,Latium,RB,0.871,0.029,LB,True
+1902,Arturo Vidal,Male,74,CM,CAM,Colo-Colo,CDM,0.436,0.23,CM,False
+1901,Yorbe Vertessen,Male,74,ST,"LW, CAM",Union Berlin,LW,0.253,0.108,RM,True
+1893,Filip Ugrinic,Male,74,CAM,CM,BSC Young Boys,CM,0.438,0.13,CDM,True
+1874,Tomáš Suslov,Male,74,RM,"CAM, CM, RW",Hellas Verona,CAM,0.421,0.161,RW,True
+1872,Luka Sučić,Male,74,CAM,CM,Real Sociedad,RM,0.288,0.24,RW,False
+1835,Mikkel Rygaard,Male,74,CM,CAM,BK Häcken,CAM,0.374,0.34,CM,True
+1815,Tommaso Pobega,Male,74,CM,CDM,Bologna,LB,0.296,0.157,CM,False
+1807,Amahl Pellegrino,Male,74,LW,LM,SJ Earthquakes,LM,0.259,0.258,LW,True
+1761,Yankuba Minteh,Male,74,RM,RW,Brighton,RW,0.352,0.292,RM,True
+1737,Joe Lolley,Male,74,RM,RW,Sydney FC,RW,0.31,0.249,RM,True
+1719,Sven Kums,Male,74,CM,,KAA Gent,CDM,0.553,0.311,CM,False
+1706,Lukáš Kalvach,Male,74,CM,CDM,Viktoria Plzeň,CDM,0.717,0.162,CM,True
+1695,Iván Jaime,Male,74,LM,"CAM, ST, LW",FC Porto,CAM,0.354,0.18,LM,True
+1679,Gauthier Hein,Male,74,CAM,RM,FC Metz,RW,0.434,0.242,CAM,False
+1649,Mohamed Fouzair,Male,74,RM,"LM, CM, RW",Al Raed,CAM,0.385,0.063,LM,False
+1638,Abdessamad Ezzalzouli,Male,74,LM,"RM, LW",Real Betis,LW,0.456,0.245,LM,True
+1634,Mateus Fernandes,Male,74,CM,"CAM, LW",Southampton,CAM,0.464,0.357,CM,True
+1630,Anwar El Ghazi,Male,74,LM,"RM, CAM, LW",Cardiff City,LW,0.287,0.166,ST,True
+1629,Rodrigo Echeverría,Male,74,CM,"CDM, CB",Huracán,CDM,0.632,0.133,CM,True
+1623,Ondrej Duda,Male,74,CM,"CDM, CAM",Hellas Verona,CAM,0.434,0.375,CM,True
+1615,Ismael Díaz,Male,74,LW,"ST, LM",U. Católica,ST,0.345,0.177,LM,True
+1606,Pedro De la Vega,Male,74,RW,"LW, LM, RM",Sounders FC,RM,0.236,0.208,LM,True
+1587,Conor Coady,Male,74,CB,,Leicester City,CDM,0.405,0.367,CB,False
+1570,Milton Casco,Male,74,LB,RB,River Plate,RB,0.249,0.108,CM,True
+1546,Manuel Benson,Male,74,RM,RW,Burnley,RW,0.415,0.264,RM,True
+1542,Gelson Martins,Male,74,RM,"LM, RW",Olympiacos FC,LM,0.307,0.188,LW,True
+1516,Liel Abada,Male,74,RW,"RM, LW",Charlotte FC,LW,0.345,0.159,LM,True
+1942,Zeki Amdouni,Male,73,ST,CAM,SL Benfica,CAM,0.614,0.144,ST,True
+1937,Nani,Male,73,LM,"LW, ST",Estrela Amadora,CAM,0.45,0.117,LW,False
+2389,Exequiel Zeballos,Male,73,RM,"RW, LW",Boca Juniors,LW,0.445,0.116,LM,True
+2367,Bruno Xadas,Male,73,CAM,"RM, CM",Tianjin JMT FC,RW,0.333,0.162,RM,False
+2225,Wilson Odobert,Male,73,LM,"RM, ST, LW",Spurs,LW,0.378,0.256,LM,True
+15099,Caroline Siems,Female,73,LB,RB,SV Werder Bremen,RB,0.275,0.114,RM,True
+15064,Leanne Kiernan,Female,73,ST,"LM, CM",Liverpool,RW,0.296,0.139,LW,False
+15046,Thelma Eninger,Female,73,RW,"CAM, RM",FC Nantes,CAM,0.54,0.073,CM,True
+15036,Raiderlín Carrasco,Female,73,LB,LM,Levante UD,RB,0.752,0.096,LB,False
+15034,Fiona Brown,Female,73,LM,"LB, CM, LW",Glasgow City FC,RW,0.331,0.168,RM,False
+15028,Julia Bianchi,Female,73,CDM,CM,Chicago Red Stars,RB,0.254,0.106,CM,False
+2349,Zlatko Tripić,Male,73,LW,"RW, LM",Viking FK,LM,0.346,0.169,RM,True
+2331,Dujon Sterling,Male,73,LB,"RB, CDM",Rangers,RB,0.771,0.027,RM,True
+2307,Jeffrey Schlupp,Male,73,LW,"CM, LM",Crystal Palace,LB,0.461,0.04,LM,False
+1975,Ben Brereton Díaz,Male,73,LW,"ST, LM",Southampton,ST,0.484,0.142,LW,True
+2286,Isaac,Male,73,ST,"LW, RW",Sevilla FC,RW,0.28,0.212,ST,True
+2296,Tatsuhiro Sakamoto,Male,73,RM,"LM, RW",Coventry City,LM,0.278,0.16,RW,True
+2212,Sebastian Nanasi,Male,73,LM,"CAM, RM, LW",Strasbourg,CAM,0.823,0.03,LW,True
+2108,Samuel Iling-Junior,Male,73,LM,LW,Bologna,RW,0.346,0.162,RM,False
+1992,Alexis Canelo,Male,73,LM,"ST, LW",Independiente,ST,0.267,0.216,LM,True
+2018,Nicolas Cozza,Male,73,LB,CB,FC Nantes,CB,0.402,0.375,LB,True
+2200,Emre Mor,Male,73,RM,"LM, CAM, RW",Fenerbahçe,RW,0.442,0.319,RM,True
+2048,Fernando,Male,73,ST,,RB Salzburg,LW,0.291,0.147,LM,False
+2020,Pejiño,Male,73,RM,"LM, RW",UD Las Palmas,RW,0.361,0.339,RM,True
+2160,Iker Losada,Male,73,RM,"LM, CAM, RW",Real Betis,LW,0.224,0.189,LM,False
+2186,João Mendes,Male,73,LW,"CM, CAM, LM",Vitória SC,CM,0.364,0.057,CAM,True
+2187,Batista Mendy,Male,73,CDM,"CM, CB",Trabzonspor,CB,0.421,0.35,CDM,True
+2194,Alexandru Mitriță,Male,73,LM,"LW, CAM",Univ. Craiova,LW,0.316,0.208,LM,True
+1971,Yoan Bonny,Male,73,ST,,Parma,LW,0.319,0.216,ST,False
+15113,Carla Andrés,Female,72,CB,CDM,SD Eibar,CDM,0.683,0.093,CB,True
+15119,Tiffany Cameron,Female,72,ST,RM,Real Betis,RB,0.234,0.057,RM,False
+15151,Camilla Küver,Female,72,RB,"LB, CB",VfL Wolfsburg,CB,0.341,0.179,RB,True
+15180,Momoko Tanikawa,Female,72,CAM,CM,FC Rosengård,CM,0.417,0.301,CAM,True
+15186,Mallory Weber,Female,72,LB,,KC Current,RB,0.333,0.1,CB,False
+2792,Rômulo,Male,72,RW,"ST, CM, RM",Rongcheng FC,CAM,0.399,0.108,RM,False
+2773,Antonio Nusa,Male,72,LM,"LW, RM",RB Leipzig,LW,0.378,0.362,LM,True
+2868,Kevin Schade,Male,72,LW,"ST, RW, LM",Brentford,RM,0.287,0.149,RW,False
+2729,Riley McGree,Male,72,LM,"CAM, LW",Middlesbrough,CM,0.201,0.127,LB,False
+2739,Bautista Merlini,Male,72,CAM,"LW, RM",Libertad,LW,0.277,0.078,RW,True
+2757,Paul-José Mpoku,Male,72,CM,"RW, ST",Incheon United,CAM,0.324,0.109,LM,False
+2777,Martín Ojeda,Male,72,CAM,"RM, LM",Orlando City,RW,0.366,0.099,RM,False
+2781,Abdülkadir Ömür,Male,72,CAM,"RM, CM",Hull City,RM,0.238,0.212,RW,True
+2860,Matisse Samoise,Male,72,RM,"RB, RW",KAA Gent,RB,0.241,0.169,CM,True
+2887,Hugo Siquet,Male,72,RM,"RB, RW",Club Brugge,RB,0.57,0.089,RM,True
+2619,Matt Grimes,Male,72,CM,CDM,Swansea City,CDM,0.457,0.242,CM,True
+2903,Jarne Steuckers,Male,72,CAM,RW,KRC Genk,RW,0.382,0.307,CAM,True
+2905,Nikola Storm,Male,72,LM,LW,KV Mechelen,LW,0.328,0.296,LM,True
+2921,Morten Thorsby,Male,72,CM,,Genoa,CDM,0.354,0.331,CM,False
+2936,Jeppe Tverskov,Male,72,CDM,CM,FC Nordsjælland,CB,0.545,0.223,CDM,False
+2954,Marios Vrousai,Male,72,LM,"CAM, RM, LW",Rio Ave FC,RM,0.372,0.266,LM,True
+2957,Luca Waldschmidt,Male,72,ST,CAM,1. FC Köln,RW,0.259,0.191,CAM,False
+2634,Fabian Holland,Male,72,CDM,"LB, LM",SV Darmstadt 98,LB,0.682,0.051,CB,True
+2662,David Moberg Karlsson,Male,72,CAM,RM,IFK Norrköping,RW,0.359,0.029,RM,False
+2615,Lukas Görtler,Male,72,CM,,FC St. Gallen,CAM,0.476,0.329,CM,False
+2475,Nathan Broadhead,Male,72,LM,LW,Ipswich,LW,0.282,0.266,LM,True
+2394,Félix Correia,Male,72,LM,"ST, LW",Gil Vicente,LW,0.355,0.244,LM,True
+2411,Danijel Aleksić,Male,72,CM,CAM,Konyaspor,CAM,0.459,0.09,RW,True
+2412,Tadeo Allende,Male,72,RM,"LM, ST, RW",RC Celta,LW,0.209,0.154,LM,False
+2427,Gustavo Sá,Male,72,CAM,CM,FC Famalicão,CM,0.225,0.141,CDM,True
+2460,Stipe Biuk,Male,72,LM,"RM, LW",Hajduk Split,LW,0.265,0.256,LM,True
+2431,Mitchel Bakker,Male,72,LM,"LB, LW",LOSC Lille,LB,0.753,0.068,LM,True
+2480,Osman Bukari,Male,72,RW,"ST, RM",Austin FC,LW,0.273,0.238,LM,False
+2523,Luismi Cruz,Male,72,RM,"CAM, LM, RW",CD Tenerife,RW,0.32,0.253,RM,True
+2551,Kevin Diks,Male,72,CB,"RB, LB",F.C. København,RB,0.354,0.201,CDM,True
+2571,Håkon Evjen,Male,72,RW,"CAM, CM, RM",FK Bodø/Glimt,RM,0.298,0.297,RW,True
+2575,Gerso,Male,72,LW,"RW, ST, LM",Incheon United,RW,0.275,0.183,LM,True
+3065,Alejandro Camargo,Male,71,CM,CDM,Coquimbo Unido,CDM,0.813,0.096,CM,True
+3106,Fábio Ronaldo,Male,71,LW,"LB, LM",Rio Ave FC,RM,0.369,0.064,RB,False
+3123,Paulino,Male,71,RM,"ST, LM, RW",R. Oviedo,RW,0.366,0.306,RM,True
+3144,Maxime Dominguez,Male,71,CM,"RM, CAM",Gil Vicente,CAM,0.417,0.222,CM,True
+3090,Fidel,Male,71,LM,"CM, CAM, LW",Albacete BP,CAM,0.24,0.2,RM,True
+3079,Alex Castro,Male,71,LM,LW,Deportes Tolima,RW,0.343,0.229,RM,False
+3071,Pierrick Capelle,Male,71,CDM,CM,Angers SCO,CM,0.307,0.091,LB,True
+3597,Hannes Wolf,Male,71,RM,"CAM, LM, RW",New York City FC,RW,0.399,0.2,RM,True
+3047,Aylton Boa Morte,Male,71,RM,RW,Kayserispor,LW,0.311,0.214,RM,False
+3040,Antoine Bernede,Male,71,CM,CDM,Lausanne-Sport,CDM,0.615,0.285,CM,True
+3013,Bae Jun Ho,Male,71,LM,"CAM, LW",Stoke City,CAM,0.301,0.193,LW,True
+3009,Barış Atik,Male,71,LW,"CAM, LM",1. FC Magdeburg,CAM,0.564,0.165,LW,True
+3160,Mamadou Fall,Male,71,ST,RM,Kasımpaşa,LM,0.262,0.186,RM,False
+15198,Faustine Bataillard,Female,71,CB,CDM,AS Saint Étienne,CDM,0.713,0.059,CM,True
+15234,Sam Kerr,Female,71,CDM,CM,FC Bayern München,CM,0.496,0.262,CDM,True
+3149,Jean-Kévin Duverne,Male,71,LB,"RB, CB",FC Nantes,CB,0.418,0.04,RB,True
+3119,Tom Davies,Male,71,CM,CDM,Sheffield Utd,CDM,0.456,0.396,CM,True
+3185,Matías Galarza,Male,71,CDM,CM,Talleres,CM,0.587,0.29,CDM,True
+3431,Rodolfo Pizarro,Male,71,LM,"CAM, LW",AEK Athens,CAM,0.336,0.155,LM,True
+3238,Ablie Jallow,Male,71,RM,"CAM, RW",FC Metz,RW,0.402,0.213,CAM,True
+3581,Birger Verstraete,Male,71,CM,CDM,OH Leuven,CDM,0.723,0.168,CM,True
+3574,Jhon Vásquez,Male,71,RM,"ST, RW",Indep. Medellín,LW,0.327,0.158,LM,False
+3536,Norman Theuerkauf,Male,71,CDM,LB,Heidenheim,CB,0.665,0.063,LB,False
+3535,Kévin Théophile-Catherine,Male,71,CB,,Dinamo Zagreb,CDM,0.347,0.286,CB,False
+3500,Matte Smets,Male,71,CB,,KRC Genk,CDM,0.466,0.311,CB,False
+3448,Nathan Redmond,Male,71,RM,"LM, ST, RW",Burnley,LW,0.34,0.139,LM,False
+3589,Nazar Voloshyn,Male,71,LM,"RM, LW",Dynamo Kyiv,RW,0.335,0.2,LW,False
+3420,Mario Gaspar,Male,71,CB,"RB, CDM",Elche CF,RB,0.72,0.042,CDM,True
+3374,Kal Naismith,Male,71,CB,,Bristol City,LB,0.555,0.166,CB,False
+3354,Leonel Miranda,Male,71,CM,CDM,Tigre,CDM,0.408,0.277,CM,True
+3294,Luis Guilherme,Male,71,RM,"LM, CAM, RW",West Ham,RW,0.36,0.208,LW,True
+3291,Ryan Leonard,Male,71,RB,"CDM, CB",Millwall,CDM,0.58,0.044,CM,True
+3277,Berkan Kutlu,Male,71,CM,CDM,Galatasaray,CDM,0.673,0.192,CM,True
+3401,Gaetano Oristanio,Male,71,CAM,ST,Venezia,RW,0.362,0.092,RM,False
+3827,Héctor Fertoli,Male,70,LM,"RM, CM, LW",Huracán,RM,0.373,0.279,LM,True
+3967,Leandro Andrade,Male,70,RW,"CAM, RM",Qarabağ FK,LW,0.373,0.195,LM,False
+3902,Jakub Hromada,Male,70,CDM,CM,FC Rapid 1923,CM,0.416,0.384,CDM,True
+3884,Gabriel Hauche,Male,70,RW,"LW, RM",Sarmiento,CAM,0.307,0.078,LM,False
+3867,Guerrero,Male,70,LM,"LB, LW",CD Tenerife,LB,0.488,0.076,CM,True
+3852,Lautaro Giaccone,Male,70,RM,"LM, RW",Rosario Central,CAM,0.413,0.102,LW,False
+3832,Carlos Forbs,Male,70,LW,"RW, LM",Wolves,RW,0.449,0.14,RM,True
+3808,Elgezabal,Male,70,CB,"CM, CDM",Levante UD,CDM,0.479,0.333,CB,True
+3820,Diego Fagundez,Male,70,LM,"RM, CAM, LW",LA Galaxy,LW,0.289,0.234,CAM,True
+3813,Yusuf Erdoğan,Male,70,RM,"LM, LB, RW",Konyaspor,LB,0.57,0.058,LM,True
+3766,Michaël Cuisance,Male,70,CM,CAM,Hertha BSC,CAM,0.433,0.111,RM,True
+15303,Elizabeth Eddy,Female,70,LB,,Angel City FC,RB,0.614,0.215,LB,False
+15334,Natalia Montilla,Female,70,RM,"RB, RW",RCD Espanyol,CM,0.16,0.107,ST,False
+3720,Dylan Bronn,Male,70,CB,,Salernitana,CDM,0.464,0.287,CB,False
+3976,Lisandro López,Male,70,ST,"CAM, LW",Sarmiento,CAM,0.341,0.208,ST,True
+15352,Noa Selimhodzic,Female,70,CM,RM,Turbine Potsdam,CDM,0.393,0.364,CM,False
+3969,Stjepan Lončar,Male,70,CDM,CM,Ferencvárosi TC,CM,0.628,0.103,CAM,True
+4107,Patrick Pflücke,Male,70,LM,"RM, LW",KV Mechelen,RM,0.313,0.134,RW,True
+3983,Adam Maher,Male,70,CDM,CM,Damac FC,CM,0.327,0.307,CDM,True
+4181,Ignacio Schor,Male,70,LM,"CAM, ST, LW",Platense,CAM,0.398,0.177,LM,True
+3703,Taylor Booth,Male,70,RM,"LM, RW",FC Utrecht,LM,0.295,0.154,LW,True
+4295,Abdellah Zoubir,Male,70,LW,"LM, CAM",Qarabağ FK,CAM,0.417,0.183,LW,True
+4226,Djaniny,Male,70,ST,"LW, RW",Al Fateh,LM,0.261,0.239,ST,False
+4212,Dario Špikić,Male,70,RW,"RM, LW",Dinamo Zagreb,LM,0.341,0.127,RM,False
+3993,Cris Martínez,Male,70,LW,"ST, LM",Huachipato,RW,0.286,0.194,LW,False
+4188,Kaly Sène,Male,70,ST,,Lausanne-Sport,LW,0.235,0.174,RW,False
+4198,Gabriel Silva,Male,70,RM,"LM, ST, RW",Santa Clara,LW,0.403,0.08,LM,False
+4156,Cheikh Sabaly,Male,70,LM,LW,FC Metz,RW,0.271,0.226,LW,False
+4139,Aaron Ramsey,Male,70,LM,"CM, CAM, LW",Burnley,CAM,0.702,0.066,CM,True
+4120,Finn Porath,Male,70,RM,"CM, RW",Holstein Kiel,CM,0.439,0.065,CDM,True
+4031,Koji Miyoshi,Male,70,RM,"CAM, RW",VfL Bochum 1848,CAM,0.467,0.194,RW,True
+4009,Jamie McGrath,Male,70,RM,"CAM, LM, RW",Aberdeen,CAM,0.331,0.082,CM,True
+3994,Alejandro Martínez,Male,70,LW,"RW, ST, LM",Talleres,RW,0.374,0.19,RM,True
+15452,Michelle Weiß,Female,69,RB,,TSG Hoffenheim,CDM,0.424,0.233,RB,False
+15379,Elexa Bahr,Female,69,ST,RM,Rac. Louisville,RW,0.272,0.207,RM,False
+15398,Ellie Jean,Female,69,CB,RB,Rac. Louisville,RB,0.646,0.082,LB,True
+15400,Lisann Kaut,Female,69,LB,RB,TSG Hoffenheim,RB,0.778,0.107,LB,True
+15408,Taylor Malham,Female,69,LB,RB,Chicago Red Stars,CDM,0.431,0.041,CM,False
+15427,Bárbara Olivieri,Female,69,RM,"CM, RW",Houston Dash,CAM,0.305,0.206,RM,False
+15431,Kiki Pickett,Female,69,CDM,CM,Bay FC,RB,0.615,0.067,LB,False
+4936,Dante Rigo,Male,69,CDM,CM,Grenoble Foot 38,CM,0.555,0.207,CDM,True
+4844,Dani Ojeda,Male,69,LM,"RM, LW",Burgos CF,CAM,0.313,0.175,LM,False
+4659,Marcel Hoffmeier,Male,69,CB,LM,SC Paderborn 07,CDM,0.368,0.293,CB,False
+4676,Jairo,Male,69,RW,"RM, LW",FC Cartagena,LB,0.686,0.042,LM,False
+4711,Sonny Kittel,Male,69,LW,"RW, CM, LM",GC Zürich,CAM,0.584,0.161,LW,False
+4725,Roman Květ,Male,69,CM,CDM,FCV Dender EH,CAM,0.261,0.245,CM,False
+4742,Mehdi Léris,Male,69,RM,RW,Pisa,CAM,0.384,0.069,CM,False
+4744,Dimitris Limnios,Male,69,LM,"RM, LW",Panathinaikos,LW,0.281,0.259,LM,True
+4766,Cebrail Makreckis,Male,69,RB,CDM,Ferencvárosi TC,CM,0.196,0.189,RB,False
+4772,Alexis Manyoma,Male,69,LW,LM,Estudiantes,LM,0.248,0.172,RW,True
+4778,Jaílson,Male,69,CB,"CDM, CM",RC Celta,CDM,0.659,0.171,CB,True
+4780,Carlos Martín,Male,69,ST,,D. Alavés,LW,0.223,0.223,ST,False
+4818,César Munder,Male,69,LW,LM,Cobresal,LM,0.265,0.264,LW,True
+4902,Ole Pohlmann,Male,69,CM,"CAM, ST",Rio Ave FC,CAM,0.395,0.141,LM,True
+4910,Brad Potts,Male,69,RB,RM,Preston,CM,0.446,0.027,CAM,False
+4949,Farley,Male,69,RM,"LM, CAM, RW",Nantong Zhiyun FC,LW,0.304,0.197,LM,False
+4974,Kingsley Sarfo,Male,69,CAM,"CM, RM",APOEL FC,RW,0.254,0.205,RM,False
+4996,Graeme Shinnie,Male,69,CDM,CM,Aberdeen,LB,0.741,0.051,CDM,False
+5016,Leo Štulac,Male,69,CDM,CM,Reggiana,CM,0.611,0.274,CDM,True
+5093,Scott Wright,Male,69,RM,"LM, CAM, RW",Birmingham City,LW,0.282,0.212,LM,False
+5099,Jackson Yueill,Male,69,CM,CDM,SJ Earthquakes,CDM,0.426,0.425,CM,True
+5101,Alexis Zapata,Male,69,RM,"CAM, RW",América de Cali,CAM,0.297,0.257,RM,True
+4671,Kastriot Imeri,Male,69,CM,"LM, CAM",BSC Young Boys,CAM,0.497,0.071,LM,True
+4959,Henri Saivet,Male,69,CM,"CDM, CAM",Clermont Foot 63,RB,0.247,0.228,CM,False
+4652,Eirik Hestad,Male,69,RM,"CAM, RW",Molde FK,CAM,0.294,0.259,RM,True
+4458,Chapela,Male,69,LM,"RM, LW",CD Eldense,LW,0.271,0.215,LM,True
+4624,Rober,Male,69,RM,"CAM, RW",N.E.C. Nijmegen,RW,0.38,0.307,RM,True
+4323,Antony,Male,69,LM,"RM, LW",Portland Timbers,RM,0.481,0.186,LM,True
+4338,Blas Armoa,Male,69,RM,"ST, RW",Tigre,RW,0.298,0.291,RM,True
+4347,Paulo Azzi,Male,69,LB,LM,Cagliari,RM,0.424,0.03,RB,False
+4402,Josh Bowler,Male,69,RM,RW,Preston,RW,0.357,0.302,RM,True
+4423,Marko Bulat,Male,69,CM,CDM,Standard Liège,RB,0.196,0.174,RM,False
+4427,Nelson Cabanillas,Male,69,LM,"LB, LW",Universitario,LB,0.535,0.163,LM,True
+4441,Ángel Cardozo Lucena,Male,69,CM,CDM,Libertad,CDM,0.743,0.16,CM,True
+4356,Alexandru Băluță,Male,69,RW,"ST, CAM, RM",FCSB,LM,0.334,0.093,RM,False
+4490,Mauricio Cuero,Male,69,RM,"LM, ST, RW",Dep. Garcilaso,LW,0.334,0.249,RM,False
+4540,Vetle Dragsnes,Male,69,LM,"LB, LW",Sp. Charleroi,RB,0.659,0.02,RM,False
+4548,Mo El Hankouri,Male,69,LM,"LB, ST, LW",1. FC Magdeburg,CAM,0.198,0.176,CM,False
+4551,Úmaro Embaló,Male,69,LM,"RM, LW",Fortuna Sittard,RM,0.334,0.181,RW,True
+4577,Fontàs,Male,69,CB,,Sporting KC,CDM,0.493,0.281,CB,False
+4580,Amankwah Forson,Male,69,RM,"LB, CM, RW",Norwich,LM,0.369,0.243,RM,False
+4594,Diego García,Male,69,LM,"LW, CAM",Liverpool,CAM,0.565,0.127,LM,True
+4496,Jhamir D'Arrigo,Male,69,RW,"RM, LM",Alianza Lima,RM,0.444,0.196,RW,True
+4622,Gastón González,Male,69,LW,LM,Nacional,RW,0.289,0.218,LW,False
+5405,Benjamin Goller,Male,68,RW,"LW, RM",1. FC Nürnberg,RM,0.424,0.149,LM,True
+5352,Ataru Esaka,Male,68,CAM,LM,Ulsan Hyundai,LM,0.282,0.127,RM,True
+5360,Andrew Farrell,Male,68,CB,,New England,RB,0.402,0.176,CDM,False
+5363,Robin Fellhauer,Male,68,CDM,"RB, CB",SV Elversberg,RB,0.805,0.051,CDM,True
+5373,Manfred Fischer,Male,68,CM,LW,FK Austria Wien,CAM,0.407,0.38,CM,False
+5389,Manuel García,Male,68,CB,"CM, CDM",Sarmiento,CDM,0.637,0.198,CB,True
+5390,Juanma García,Male,68,RM,"ST, LM, RW",Albacete BP,LM,0.275,0.146,LW,True
+5447,Moritz Heyer,Male,68,RB,"LB, CB",Hamburger SV,CDM,0.551,0.047,CB,False
+5407,Ray Gómez,Male,68,CAM,CM,Sport Huancayo,CM,0.398,0.275,CAM,True
+5409,Bruninho,Male,68,LW,"RW, CAM, LM",Cercle Brugge,CAM,0.347,0.287,LW,True
+5502,Filip Kaloč,Male,68,CM,CDM,Kaiserslautern,CDM,0.585,0.063,CB,True
+5516,Aljoscha Kemlein,Male,68,CM,CDM,Union Berlin,CDM,0.469,0.398,CM,True
+5325,Lohann Doucet,Male,68,CDM,CM,Paris FC,CM,0.475,0.395,CDM,True
+5519,Benhur Keser,Male,68,LM,"ST, RM, LW",Çaykur Rizespor,LW,0.302,0.233,LM,True
+5329,Dennis Dressel,Male,68,CDM,CM,Grazer AK,CM,0.627,0.216,CDM,True
+5169,Baltasar Barcia,Male,68,RM,"RB, LM, RW",Independiente,CM,0.332,0.086,LM,False
+5308,Mateo Del Blanco,Male,68,LM,"LB, LW",Unión,CM,0.251,0.087,LB,False
+5305,Eguinaldo,Male,68,LM,LW,Shakhtar Donetsk,LW,0.323,0.183,RW,True
+5274,Darko Churlinov,Male,68,RM,"ST, CAM, RW",Jagiellonia,CAM,0.25,0.109,LM,True
+5236,Rudy Camacho,Male,68,CB,,Columbus Crew,CDM,0.687,0.151,CB,False
+5235,Fabrizio Caligara,Male,68,CM,,Sassuolo,CDM,0.435,0.404,CM,False
+5227,Martín Cáceres,Male,68,CB,RB,LA Galaxy,RB,0.38,0.32,CB,True
+5212,Luke Brattan,Male,68,CDM,CM,Macarthur FC,CM,0.536,0.309,CDM,True
+5191,Filip Bilbija,Male,68,LM,"RM, CAM, LW",SC Paderborn 07,LW,0.246,0.224,RM,True
+5175,Emerson Batalla,Male,68,RW,"RM, LW",Alianza FC,LW,0.266,0.203,RM,True
+5164,Aliou Baldé,Male,68,RW,RM,VfL Bochum 1848,LM,0.277,0.176,RM,False
+5118,Muteb Al Harbi,Male,68,LB,LM,Al Hilal,LM,0.354,0.191,LW,True
+5116,Nariman Akhundzada,Male,68,RW,"CAM, RM",Qarabağ FK,LW,0.268,0.183,ST,False
+5112,Bobby Adekanye,Male,68,RM,RW,Go Ahead Eagles,RW,0.296,0.237,RM,True
+5109,Matías Abaldo,Male,68,RM,RW,Gimnasia,LM,0.282,0.258,RM,False
+5571,Lucas Lemos,Male,68,CDM,CB,Liverpool,CB,0.46,0.286,CDM,True
+5543,Kacper Kozłowski,Male,68,LM,"CAM, LW",Gaziantep,CM,0.468,0.042,CDM,False
+5569,Iván Leguizamón,Male,68,RM,"LM, CAM, RW",San Lorenzo,RW,0.309,0.303,RM,True
+5952,Kerwin Vargas,Male,68,LW,"RM, RW, LM",Charlotte FC,LM,0.274,0.263,LW,True
+5768,Michał Rakoczy,Male,68,CAM,,Cracovia,LW,0.315,0.142,LM,False
+6003,Dilan Zúñiga,Male,68,LB,RB,Palestino,RB,0.846,0.087,LB,True
+5996,Cristián Zavala,Male,68,RW,"LW, RM",Colo-Colo,RM,0.318,0.216,LM,True
+5989,Yaw Yeboah,Male,68,LM,"RM, CAM, LW",Columbus Crew,LB,0.512,0.169,LM,False
+5942,Jules Van Cleemput,Male,68,CB,RB,KV Mechelen,RB,0.574,0.214,CB,True
+5926,Tidjany Touré,Male,68,LM,LW,Gil Vicente,LW,0.4,0.29,LM,True
+5921,David Tijanić,Male,68,CAM,CM,Göztepe,LM,0.366,0.206,CAM,False
+5866,Edgar Sevikyan,Male,68,CAM,"RM, ST",Ferencvárosi TC,RW,0.368,0.08,RM,False
+5865,Mats Seuntjens,Male,68,ST,"LM, CAM",CD Castellón,CAM,0.368,0.044,LM,True
+5849,Andrés Sarmiento,Male,68,LM,LW,Atl. Nacional,RM,0.256,0.247,LM,False
+5845,Kodai Sano,Male,68,LM,"CAM, CM, LW",N.E.C. Nijmegen,CM,0.435,0.055,CDM,True
+5794,Harold Rivera,Male,68,CDM,CM,América de Cali,CM,0.313,0.216,CDM,True
+5863,Seo Min Woo,Male,68,CM,CDM,Gimcheon Sangmu,CDM,0.596,0.27,CM,True
+5744,César Pinares,Male,68,CAM,"CM, RM",Uni. Católica,CM,0.276,0.239,CAM,True
+5659,Agustín Mulet,Male,68,CM,CDM,Ind. Rivadavia,CDM,0.447,0.381,CM,True
+5614,Alexandru Mățan,Male,68,CAM,LM,Columbus Crew,LM,0.314,0.07,RM,True
+5620,Bradley Mazikou,Male,68,LB,,Servette FC,RB,0.876,0.059,LB,False
+5735,Dimitri Petratos,Male,68,ST,CAM,Mohun Bagan SG,CAM,0.359,0.077,LW,True
+5636,August Mikkelsen,Male,68,LW,"ST, CAM, LM",FK Bodø/Glimt,CAM,0.324,0.25,LW,True
+5641,Demetri Mitchell,Male,68,LM,"LB, RM, LW",Exeter City,LB,0.483,0.235,LM,True
+5627,Anis Mehmeti,Male,68,LM,LW,Bristol City,CAM,0.353,0.212,LM,False
+5670,Kyle Naughton,Male,68,CB,RB,Swansea City,RB,0.394,0.274,CB,True
+5693,Olaetxea,Male,68,CDM,"CM, CB",R. Sporting,CM,0.482,0.316,CDM,True
+5708,Levin Öztunalı,Male,68,RW,"CM, RM",Hamburger SV,LM,0.277,0.071,CAM,False
+5734,Lukas Petkov,Male,68,CM,"CAM, LW",SV Elversberg,CAM,0.363,0.267,CM,True
+6427,Damian Kądzior,Male,67,RM,"LM, RW",Piast Gliwice,LM,0.308,0.261,RM,True
+15554,Imane Touriss,Female,67,RM,"ST, RW",En Avant Guingamp,ST,0.283,0.125,RW,True
+6439,Matty Kennedy,Male,67,LM,"RM, RB, LW",Kilmarnock,RM,0.489,0.215,LM,True
+6477,Paddy Lane,Male,67,LM,"RM, LW",Portsmouth,RW,0.31,0.145,RM,False
+6490,Lee Soo Bin,Male,67,CDM,CM,Jeonbuk Hyundai,CM,0.698,0.162,CDM,True
+6514,Álex López,Male,67,CDM,CM,Racing de Ferrol,CM,0.608,0.152,CDM,True
+6628,Başar Önal,Male,67,LM,"RM, LW",N.E.C. Nijmegen,LW,0.281,0.237,RW,True
+6650,Adrian Păun,Male,67,CAM,"LW, CM",CFR 1907 Cluj,LW,0.291,0.165,LM,True
+6699,Kasim Rabihic,Male,67,CAM,CM,Saarbrücken,LW,0.303,0.209,LM,False
+15561,Nicole Woldmann,Female,67,RM,RW,Carl Zeiss Jena,RW,0.339,0.257,RM,True
+15555,Naroa,Female,67,CB,,Granada CF,RB,0.571,0.087,LB,False
+6922,Sean Zawadzki,Male,67,CB,"CM, LM",Columbus Crew,CDM,0.532,0.235,CB,False
+15534,Savy King,Female,67,LB,,Bay FC,RB,0.586,0.161,LB,False
+6710,Joel Randall,Male,67,CAM,LM,Peterborough,LM,0.271,0.088,LW,True
+6732,Rúben Lima,Male,67,CB,LB,Estrela Amadora,LB,0.615,0.062,CDM,True
+6748,Iván Romero,Male,67,ST,"RM, LM",Levante UD,RM,0.279,0.15,LM,True
+6807,Samuel Shashoua,Male,67,ST,"CAM, RM",Minnesota United,LM,0.364,0.091,LW,False
+6925,Luca Zuffi,Male,67,CDM,CM,FC Winterthur,CM,0.297,0.149,LB,True
+6836,Jared Stroud,Male,67,RM,"LM, RW",D.C. United,CAM,0.471,0.069,CM,False
+6865,Idrissa Touré,Male,67,CDM,CM,Pisa,CM,0.493,0.157,CDM,True
+6846,Niklas Tauer,Male,67,CDM,CB,Braunschweig,CB,0.422,0.312,CDM,True
+6414,Ruben Yttergård Jenssen,Male,67,CDM,CM,Tromsø IL,LB,0.302,0.204,CM,False
+6416,Jeong Woon,Male,67,CB,LB,Jeju United,LB,0.856,0.02,LM,True
+6150,Graham Burke,Male,67,LW,"RW, ST, LM",Shamrock Rovers,CAM,0.526,0.054,RW,False
+6401,Galego,Male,67,LW,LM,Jeju United,RM,0.332,0.099,LM,False
+6160,Mihai Căpățînă,Male,67,RB,CM,Univ. Craiova,RM,0.263,0.126,CM,False
+6045,Nilson Angulo,Male,67,LW,"RW, LM",RSC Anderlecht,LM,0.28,0.202,RW,True
+6065,Rafał Augustyniak,Male,67,CB,,Legia Warszawa,CDM,0.51,0.3,CB,False
+6075,Jean-Mattéo Bahoya,Male,67,LM,"CAM, LW",Frankfurt,LW,0.298,0.216,CAM,True
+6090,Daniel Barrea,Male,67,RW,"LW, ST, RM",Godoy Cruz,ST,0.26,0.227,RW,True
+6109,Antoine Bernier,Male,67,ST,"LM, RM",Sp. Charleroi,LM,0.308,0.08,LW,True
+6122,Rodrigo Bogarín,Male,67,CAM,"RM, RW",Defensa,LW,0.374,0.045,LM,False
+6126,Moïse Bombito,Male,67,CB,LB,OGC Nice,RB,0.379,0.245,CB,False
+6133,Robbie Brady,Male,67,LB,RB,Preston,CM,0.393,0.146,LB,False
+6838,Martin Suchomel,Male,67,LB,RB,Sparta Praha,RB,0.695,0.053,CB,True
+6176,Joseph Ceesay,Male,67,RM,"RB, RW",Cesena,RB,0.461,0.305,RM,True
+6398,Zeidane Inoussa,Male,67,LW,"RW, LM",BK Häcken,LM,0.278,0.206,RW,True
+6185,Lallianzuala Chhangte,Male,67,RW,"LM, LW, RM",Mumbai City FC,RM,0.29,0.266,LM,True
+6193,Zach Clough,Male,67,LM,"RM, CAM, LW",Adelaide United,CAM,0.416,0.169,LM,True
+6199,Christian Conteh,Male,67,RW,"ST, LW, RM",Braunschweig,LW,0.377,0.17,LM,True
+6227,Wessel Dammers,Male,67,CB,,Randers FC,CDM,0.375,0.34,CB,False
+6233,Luis de la Cruz,Male,67,CDM,"CM, RB",S. Trinidense,RB,0.422,0.257,CDM,True
+6296,José Fontán,Male,67,CB,LB,Arouca,LB,0.672,0.144,CB,True
+6330,Diego González,Male,67,LW,"RW, LM",Latium,RW,0.241,0.076,CAM,True
+6342,Lamine Gueye,Male,67,RM,RW,Paris FC,LW,0.289,0.096,LM,False
+6361,Wes Harding,Male,67,CB,RB,Millwall,RB,0.38,0.375,CB,True
+6842,Richmond Tachie,Male,67,ST,RM,Kaiserslautern,LM,0.237,0.194,LW,False
+7057,Jakob Breum,Male,66,RM,"LM, RW",Go Ahead Eagles,CAM,0.54,0.056,LW,False
+7064,Thomas Bruns,Male,66,CAM,CM,Heracles Almelo,CM,0.757,0.098,CAM,True
+6935,Nahuel Acosta,Male,66,RW,"RM, LW",Peñarol,LW,0.411,0.329,RW,True
+7509,Yaimar Medina,Male,66,LB,"LW, LM",IDV,LM,0.373,0.296,LB,True
+7504,John McAtee,Male,66,ST,CAM,Bolton,LM,0.235,0.197,ST,False
+7471,Jonathan Lucca,Male,66,CM,CDM,AVS Futebol SAD,CDM,0.654,0.066,LB,True
+7462,Jasper Löffelsend,Male,66,CDM,CM,Colorado Rapids,RB,0.642,0.113,CDM,False
+7455,Victor Lind,Male,66,LM,"ST, RM, LW",FC Midtjylland,RM,0.319,0.251,LM,True
+7446,Kelvin Leerdam,Male,66,CB,RB,Heracles Almelo,RB,0.282,0.175,CDM,True
+7443,Lee Jin Hyun,Male,66,CM,LM,Puszcza,RM,0.184,0.152,CM,False
+7411,Eric Bugale Kitolano,Male,66,CAM,CM,Lillestrøm SK,LM,0.335,0.144,RM,False
+7404,Kim Geon Woong,Male,66,CB,"CM, CDM",Jeju United,CDM,0.651,0.048,CM,True
+7359,Wolke Janssens,Male,66,CB,RB,STVV,RB,0.459,0.117,CDM,True
+7324,Philipp Hercher,Male,66,RM,"RB, RW",1. FC Magdeburg,RB,0.562,0.219,RM,True
+7309,Maren Haile-Selassie,Male,66,RM,"LM, CAM, RW",Chicago Fire FC,LM,0.314,0.208,LW,True
+7283,Claude Gonçalves,Male,66,CM,,Legia Warszawa,CDM,0.514,0.369,CM,False
+7280,Eddy Gnahoré,Male,66,CDM,CM,FC Dinamo 1948,CM,0.495,0.185,CDM,True
+7269,Gianluca Gaudino,Male,66,CAM,LM,Aleman. Aachen,CM,0.517,0.317,CAM,False
+7260,Orlando Gaona Lugo,Male,66,RM,"LM, RW",Club Nacional,LM,0.379,0.171,LW,True
+7243,Théo Fonseca,Male,66,ST,RM,FC Famalicão,RW,0.255,0.071,RM,False
+7239,Mathias Fixelles,Male,66,CDM,"CM, RM",KVC Westerlo,CM,0.522,0.292,CDM,True
+7211,Lawrence Ennali,Male,66,LM,"RM, LW",Houston Dynamo,RM,0.291,0.236,LM,True
+7169,Ronaldo Deaconu,Male,66,CM,"CAM, RW",FC Hermannstadt,RM,0.282,0.083,CAM,False
+7162,Owen Dale,Male,66,RM,"LM, RW",Oxford United,LM,0.275,0.233,RW,True
+7149,Luke Cundle,Male,66,CM,"CAM, CDM",Wolves,CAM,0.51,0.298,CM,True
+7142,Fernando Cornejo,Male,66,CM,CDM,LDU Quito,CDM,0.488,0.37,CM,True
+7134,Ramazan Civelek,Male,66,RM,"RB, LM, RW",Kayserispor,RB,0.471,0.115,RM,True
+7126,Ilyas Chouaref,Male,66,CAM,"LM, ST",FC Sion,LW,0.323,0.046,LM,False
+7111,Lucas Cepeda,Male,66,LW,LM,Colo-Colo,LM,0.3,0.272,LW,True
+7098,Gustavo Canto,Male,66,LB,CB,Gimnasia,CB,0.607,0.183,LB,True
+7075,Nishan Burkart,Male,66,LM,"RM, LW",FC Winterthur,RW,0.267,0.187,RM,False
+7073,Livan Burcu,Male,66,LM,LW,1. FC Magdeburg,CAM,0.379,0.115,LW,False
+7056,Julián Brea,Male,66,RW,"LW, RM",Huachipato,RM,0.315,0.232,RW,True
+7538,Moon Seon Min,Male,66,LM,LW,Jeonbuk Hyundai,ST,0.471,0.175,LM,False
+7540,Iván Morante,Male,66,CDM,CM,Burgos CF,CM,0.455,0.341,CDM,True
+7785,Henok Teklab,Male,66,RM,"LM, LB, RW",R. Union St.-G.,CAM,0.431,0.084,LM,False
+6948,Sami Al Najai,Male,66,CAM,"RM, LM",Al Nassr,RM,0.237,0.09,RW,True
+6953,Hamad Al Yami,Male,66,RM,"RB, LB, RW",Al Hilal,RB,0.372,0.307,RM,True
+6968,Michael Ameyaw,Male,66,RM,"LM, RW",Piast Gliwice,LM,0.296,0.204,LW,True
+15575,Martina Fernández,Female,66,CB,,FC Barcelona,RB,0.323,0.195,CDM,False
+15584,Abbie Larkin,Female,66,LW,LM,Crystal Palace,RM,0.341,0.15,RW,False
+7875,Aaron Zehnter,Male,66,LM,"LB, LW",SC Paderborn 07,LB,0.895,0.039,LM,True
+7866,Griffin Yow,Male,66,RM,RW,KVC Westerlo,RW,0.326,0.178,LW,True
+7853,Ayman Yahya,Male,66,RM,"LM, RW",Al Nassr,RW,0.368,0.315,RM,True
+7817,Daniël van Kaam,Male,66,CDM,CM,Heracles Almelo,CM,0.411,0.352,CDM,True
+7815,Jochem van de Kamp,Male,66,RM,"RB, CM, RW",Almere City FC,CM,0.769,0.022,CDM,True
+7799,Edson Tortolero,Male,66,RM,"CAM, ST, RW",Carabobo FC,LM,0.331,0.174,LW,False
+7798,Juan Pablo Torres,Male,66,LM,"RB, LW",Atl. Nacional,RM,0.325,0.201,LM,False
+7792,Nigel Thomas,Male,66,LW,"RW, LM",Nacional,RM,0.344,0.217,LM,False
+7763,Luka Stojković,Male,66,CAM,LW,Dinamo Zagreb,LW,0.356,0.153,LM,True
+7553,Ibrahim Mustapha,Male,66,ST,,LASK,RM,0.312,0.1,LM,False
+7744,Simon Skrabb,Male,66,RW,"CAM, RM",Kalmar FF,RM,0.236,0.178,RW,True
+7743,Simon Skarlatidis,Male,66,RM,"LM, CM, RW",Unterhaching,LW,0.28,0.145,LM,False
+7740,Dávid Sigér,Male,66,CM,CDM,Sepsi OSK,CDM,0.612,0.23,CM,True
+7724,Kevin Schumacher,Male,66,LM,LW,FC Hansa Rostock,LW,0.246,0.245,LM,True
+7717,Leo Sauer,Male,66,LW,"CAM, LM",NAC Breda,LM,0.35,0.274,LW,True
+7714,Cristian Săpunaru,Male,66,CB,,FC Rapid 1923,CDM,0.6,0.115,CB,False
+7695,Romario Rösch,Male,66,LM,"RM, LW",SSV Ulm 1846,RM,0.435,0.188,LM,True
+7686,Memo Rodriguez,Male,66,LM,"CM, RM, LW",Sporting KC,CAM,0.263,0.201,LM,False
+7675,Søren Rieks,Male,66,LM,LW,Malmö FF,CM,0.29,0.086,CAM,False
+7617,Tomáš Ostrák,Male,66,RM,"LM, CAM, RW",St. Louis CITY SC,CAM,0.258,0.138,LM,True
+7601,Kazeem Olaigbe,Male,66,LM,"CAM, RM, LW",Cercle Brugge,RM,0.303,0.279,LM,True
+7580,Ollie Norburn,Male,66,CM,CDM,Blackpool,CDM,0.466,0.305,CM,True
+7569,Cristian Neguț,Male,66,RM,"ST, LM, RW",FC Hermannstadt,LM,0.266,0.123,LW,True
+7524,Georgi Milanov,Male,66,LW,"RW, CAM, LM",FC Dinamo 1948,CAM,0.583,0.042,RM,True
+8087,Tommaso Corazza,Male,65,LB,"LM, RB",Bologna,RB,0.619,0.157,LB,True
+8466,David McGoldrick,Male,65,CAM,ST,Notts County,ST,0.575,0.189,CAM,True
+8424,Brad Lyons,Male,65,CM,"CDM, RB",Kilmarnock,CDM,0.413,0.353,CM,True
+8591,Célio Pompeu,Male,65,LM,"LW, RW",St. Louis CITY SC,LW,0.438,0.225,LM,True
+8580,Kamil Pestka,Male,65,CB,LM,Raków,LB,0.772,0.078,CB,False
+8570,Jack Payne,Male,65,CM,CAM,Colchester,CAM,0.342,0.284,CM,True
+8567,Callum Paterson,Male,65,ST,"RM, RB",Sheffield Wed,CAM,0.305,0.149,ST,False
+8540,Afonso Rodrigues,Male,65,LM,LW,FC Famalicão,RW,0.286,0.15,RM,False
+8522,Maximiliano Núñez,Male,65,RW,RM,Universitario,RM,0.517,0.104,LM,True
+8516,Claus Niyukuri,Male,65,CB,LB,FK Haugesund,RB,0.462,0.326,CB,False
+8502,Lubambo Musonda,Male,65,LB,RM,1. FC Magdeburg,RM,0.251,0.158,RB,True
+8499,Maurice Multhaup,Male,65,CAM,RB,Saarbrücken,RM,0.416,0.037,LM,False
+8176,Marcus Fraser,Male,65,CB,,St. Mirren,RB,0.511,0.264,CB,False
+8461,Pathé Mboup,Male,65,LM,"RM, LW",Pau FC,LW,0.343,0.272,LM,True
+8442,Stone Mambo,Male,65,CB,LB,Rodez AF,LB,0.493,0.266,CB,True
+8408,Francesco Lo Celso,Male,65,LM,"CM, CAM, LW",Rosario Central,CM,0.519,0.073,CAM,True
+8653,Cris Salvador,Male,65,CM,CDM,Elche CF,CDM,0.662,0.199,CM,True
+8391,Jakob Lemmer,Male,65,RW,RM,Dynamo Dresden,LW,0.37,0.191,LM,False
+8371,Rémy Labeau Lascary,Male,65,RM,"ST, RW",RC Lens,RW,0.235,0.163,ST,True
+8362,Soichiro Kozuki,Male,65,RM,RW,1860 München,LM,0.34,0.206,LW,False
+8336,Aaron Keller,Male,65,LM,"RM, LW",SSV Ulm 1846,LW,0.239,0.171,RW,True
+8322,Zak Jules,Male,65,CB,LB,Rotherham Utd,LB,0.615,0.195,CB,True
+8318,Patrick Joosten,Male,65,LW,"RW, LM",Willem II,LM,0.288,0.268,LW,True
+8316,Gethin Jones,Male,65,CB,RB,Bolton,RB,0.555,0.141,CB,True
+8286,Christopher Ikonomidis,Male,65,RM,"LM, ST, RW",Macarthur FC,LM,0.301,0.211,RM,True
+8244,Mansour Hamzi,Male,65,CM,"RM, LW",Al Khaleej,RM,0.209,0.078,LM,True
+8219,Patrick Greil,Male,65,CAM,,SV Sandhausen,CM,0.337,0.324,CAM,False
+8214,Jacobo,Male,65,RM,"LM, CAM, RW",Córdoba CF,LW,0.316,0.098,LM,False
+8193,Djeidi Gassama,Male,65,LM,LW,Sheffield Wed,ST,0.244,0.223,LW,False
+8612,Eliano Reijnders,Male,65,LM,"RM, LW",PEC Zwolle,RM,0.234,0.175,LM,True
+8662,Thomas Santos,Male,65,RW,"RB, RM",IFK Göteborg,RB,0.618,0.048,RM,True
+8178,Juan Freytes,Male,65,CB,"LB, LM",Alianza Lima,LB,0.657,0.145,CB,True
+8078,Alexandre Coeff,Male,65,RB,CB,Kerala Blasters,CDM,0.634,0.043,CB,False
+7886,Paulos Abraham,Male,65,LM,"ST, LW",IFK Göteborg,LW,0.31,0.165,RW,True
+7891,Michel Ndary Adopo,Male,65,CM,CDM,Cagliari,CDM,0.675,0.16,CM,True
+7904,Ali Al Hassan,Male,65,CDM,CM,Al Nassr,CM,0.47,0.389,CDM,True
+7927,Kent-Are Antonsen,Male,65,CM,"CB, LM",Tromsø IL,LB,0.401,0.135,CDM,False
+7930,Rob Apter,Male,65,RM,"CAM, RW",Blackpool,RW,0.24,0.238,RM,True
+7932,Kelvin Arase,Male,65,RM,"LM, ST, RW",SV Waldhof,LW,0.339,0.137,LM,False
+7940,David Atanga,Male,65,RM,"ST, RW",Wolfsberger AC,LM,0.31,0.238,RM,False
+7976,Rafik Belghali,Male,65,RB,,KV Mechelen,RM,0.4,0.241,RB,False
+8044,Josh Campbell,Male,65,CAM,CM,Hibernian,CM,0.558,0.11,CDM,True
+8053,Marc Casadó,Male,65,CDM,"CM, RB",FC Barcelona,CM,0.63,0.209,CDM,True
+8054,Aljaž Casar,Male,65,CM,CDM,Dynamo Dresden,CDM,0.473,0.368,CM,True
+8063,Maikel Chang,Male,65,RM,"LM, RW",Real Salt Lake,LB,0.349,0.059,LM,False
+8080,Collado,Male,65,ST,RM,Gil Vicente,LW,0.204,0.127,LM,False
+8667,Widen Saucedo,Male,65,RB,CB,Wilstermann,CB,0.454,0.268,RB,True
+8090,Miguel Cornejo,Male,65,CAM,CM,Dep. Garcilaso,CM,0.389,0.183,CAM,True
+8091,Valentin Costache,Male,65,RM,"LM, ST, RW",UTA Arad,LW,0.281,0.169,RW,False
+8124,Justin Diehl,Male,65,LM,"ST, LW",VfB Stuttgart,LW,0.318,0.163,LM,True
+8128,Christos Donis,Male,65,CDM,,Radomiak Radom,CM,0.248,0.075,RM,False
+8133,Anderson,Male,65,RM,"RB, RW",Blau-Weiss Linz,RB,0.807,0.051,RM,True
+8175,Matías Fracchia,Male,65,CB,LB,Danubio,LB,0.552,0.268,CB,True
+8807,Thibault Vlietinck,Male,65,RM,"RB, RW",OH Leuven,RB,0.491,0.119,LB,True
+8745,Cedric Teguía,Male,65,LM,LW,FC Cartagena,LB,0.522,0.158,LM,False
+8744,Ryan Teague,Male,65,CDM,CM,Melb. Victory,CM,0.522,0.222,CDM,True
+8726,Simon Strand,Male,65,LB,RB,Hammarby IF,RB,0.74,0.114,LB,True
+8685,Jordan Shipley,Male,65,LB,"LM, CM",Shrewsbury,CM,0.233,0.185,LB,True
+8680,Alessandro Sersanti,Male,65,CM,"CDM, CAM",Reggiana,CDM,0.295,0.229,RB,True
+8184,Nicolas Galazzi,Male,65,CAM,,Brescia,RM,0.358,0.099,RW,False
+9139,Ethan Galbraith,Male,64,CAM,"CM, RB",Leyton Orient,CM,0.537,0.065,CDM,True
+9128,Mariusz Fornalczyk,Male,64,RM,"LM, RW",Korona Kielce,RW,0.31,0.223,LW,True
+8887,Louis Appéré,Male,64,ST,LM,Stevenage,LM,0.282,0.121,LW,True
+9104,Romain Esse,Male,64,RM,"CAM, RW",Millwall,CAM,0.364,0.181,RM,True
+9099,Rodney Elongo-Yombo,Male,64,ST,"LM, RM",B. Dortmund II,LM,0.258,0.128,RM,True
+9092,Malamine Efekele,Male,64,RM,"RW, ST",Cercle Brugge,LW,0.321,0.142,RW,False
+9064,Maximilian Dittgen,Male,64,ST,LM,FC Ingolstadt 04,LM,0.313,0.088,RM,True
+9055,Jack Diamond,Male,64,LW,"LM, RW",Stockport,LM,0.315,0.167,RM,True
+9040,Jasper Dahlhaus,Male,64,LM,"RM, LW",Fortuna Sittard,RM,0.265,0.243,LW,True
+9223,Raphael Hofer,Male,64,CM,,RB Salzburg,CDM,0.417,0.254,CM,False
+9019,Luciano Cingolani,Male,64,RW,RM,Godoy Cruz,LW,0.344,0.208,LM,False
+9018,Sander Christiansen,Male,64,LB,"CDM, CM",Sarpsborg 08,RB,0.376,0.037,CM,False
+9017,Peter Buch Christiansen,Male,64,RW,"ST, LW, RM",Viking FK,ST,0.329,0.189,RW,True
+8982,Calavera,Male,64,CM,,CD Castellón,CDM,0.72,0.177,CM,False
+8981,Álex Calatrava,Male,64,RM,"LM, RW",CD Castellón,RW,0.376,0.302,RM,True
+8979,Kévin Cabral,Male,64,LM,"ST, RM, LW",Colorado Rapids,RM,0.356,0.305,LM,True
+8976,Gustavo Caballero,Male,64,RM,"LM, RW",Club Nacional,LW,0.319,0.247,RM,False
+8965,Ryan Broom,Male,64,CM,RB,Fleetwood Town,RM,0.239,0.151,LM,False
+8959,Zachary Brault-Guillard,Male,64,RM,"RB, RW",FC Lugano,RB,0.505,0.219,RM,True
+8908,Óscar Barreto,Male,64,CM,"CAM, RW",UCV,CAM,0.336,0.057,RM,True
+8892,Josh Atencio,Male,64,CDM,"CM, CB",Sounders FC,CB,0.588,0.205,CDM,True
+8888,Arvin Appiah,Male,64,LM,"RM, RW, LW",Nacional,LW,0.354,0.195,RW,True
+15630,Nazareth Martin,Female,64,LB,,Sevilla FC,CDM,0.488,0.041,RB,False
+9119,Jayden Fevrier,Male,64,RW,"LM, LB, RM",Stockport,LB,0.358,0.136,LM,True
+9633,Rafael Brito,Male,64,CM,,Casa Pia AC,CDM,0.347,0.211,CM,False
+9579,Josema,Male,64,CB,,Górnik Zabrze,LB,0.414,0.404,CB,False
+9473,Sami Ouaissa,Male,64,CAM,,N.E.C. Nijmegen,RM,0.333,0.084,RW,False
+9492,Thore Pedersen,Male,64,RB,LB,SK Brann,CDM,0.599,0.135,RB,False
+9493,Matti Peltola,Male,64,CDM,CB,D.C. United,CB,0.432,0.225,CDM,True
+9511,Ignacio Pintos,Male,64,RM,"CAM, CM, RW",Danubio,CM,0.402,0.065,CAM,True
+9512,Reno Piscopo,Male,64,CAM,"LM, ST",Melb. Victory,LM,0.281,0.258,CAM,True
+9545,Julian Rieckmann,Male,64,CDM,CM,SV Waldhof,CB,0.625,0.059,RB,False
+9569,Jon Russell,Male,64,CM,CDM,Barnsley,CDM,0.486,0.282,CM,True
+9597,Nikola Sekulov,Male,64,CAM,"RM, LM",Sampdoria,RM,0.286,0.108,LM,True
+9466,Renzo Orihuela,Male,64,CB,"RB, RM",Bolívar,RB,0.435,0.302,CB,True
+9610,Omar Sijarić,Male,64,RM,RW,FC Erzgebirge Aue,CAM,0.466,0.073,LM,False
+9618,Naatan Skyttä,Male,64,CM,CAM,USL Dunkerque,CAM,0.748,0.079,CM,True
+9630,Gabriel Sotomayor,Male,64,LM,"LW, RW",The Strongest,RW,0.295,0.206,RM,True
+9712,Tim Waker,Male,64,LB,,Brommapojkarna,RM,0.392,0.031,LM,False
+9713,Jamie Walker,Male,64,CAM,"CM, LW",Bradford City,LM,0.274,0.16,RM,False
+9746,Aygün Yıldırım,Male,64,RM,"ST, LM, RW",Arminia Bielefeld,LM,0.289,0.162,LW,True
+9757,Gjivai Zechiël,Male,64,CM,CDM,Feyenoord,CDM,0.466,0.309,CM,True
+9470,Arnau Ortiz,Male,64,LM,LW,Śląsk Wrocław,RM,0.306,0.254,LM,False
+9527,Renzo Rabino,Male,64,LM,"LB, LW",Cerro Largo,LB,0.813,0.057,LM,True
+9460,Roberto Alves,Male,64,CDM,"CAM, CM",Radomiak Radom,LB,0.283,0.102,CM,False
+9233,Gabriel Iancu,Male,64,ST,,Farul Constanța,CAM,0.345,0.07,RW,False
+9247,Paweł Jaroszyński,Male,64,LM,"LB, LW",Salernitana,LB,0.662,0.08,LM,True
+9269,Mohammed Kamara,Male,64,LW,"RW, LM",CFR 1907 Cluj,LM,0.265,0.231,LW,True
+9427,Torben Müsel,Male,64,CM,,Rot-Weiss Essen,CAM,0.362,0.124,ST,False
+9282,Anan Khalaili,Male,64,RW,"ST, RM",R. Union St.-G.,LW,0.404,0.213,LM,False
+9283,Benji Kikanović,Male,64,LM,"LW, ST",SJ Earthquakes,ST,0.285,0.112,RM,True
+9298,Niklas Kölle,Male,64,LM,"LB, LW",SSV Ulm 1846,LB,0.833,0.052,LM,True
+9332,Jonathan Leko,Male,64,ST,RW,MK Dons,RM,0.3,0.1,LM,False
+9354,Angelo Lucena,Male,64,RM,"CAM, CM, RW",Metropolitanos,CM,0.549,0.065,CAM,True
+9357,Gustav Lundgren,Male,64,RW,RM,GAIS,CAM,0.259,0.16,RM,False
+9361,Gary Mackay-Steven,Male,64,LM,"RM, LW",Kilmarnock,RM,0.299,0.28,LM,True
+9374,Richonell Margaret,Male,64,RM,"LM, ST, RW",RKC Waalwijk,LW,0.355,0.137,LM,False
+9378,Felipe,Male,64,CDM,CM,Orlando City,CM,0.426,0.269,CDM,True
+9395,Jorge Mendoza,Male,64,CM,"CDM, RM",Sportivo Luqueño,CAM,0.594,0.044,RM,False
+9407,Muzepper Mirahmetjan,Male,64,CM,CDM,Rongcheng FC,LB,0.618,0.053,LM,False
+9425,Alex Murphy,Male,64,CB,LB,Newcastle Utd,LB,0.438,0.342,CB,True
+9242,Aziel Jackson,Male,64,CAM,RM,Columbus Crew,LM,0.256,0.121,LW,False
+10067,Regan Hendry,Male,63,CM,,Tranmere Rovers,LB,0.359,0.238,CM,False
+10088,Zidane Iqbal,Male,63,CM,"CAM, CDM",FC Utrecht,CAM,0.64,0.082,LW,True
+10054,Ben Halloran,Male,63,LM,"RM, ST, LW",Brisbane Roar,RM,0.335,0.26,LM,True
+10090,Alexandru Ișfan,Male,63,RM,RW,FC Gloria Buzău,RW,0.261,0.247,RM,True
+10036,Enso González,Male,63,LW,"RW, CAM, LM",Wolves,RM,0.266,0.071,RW,False
+10100,Kelvin John,Male,63,RM,"LM, RW",AaB,RW,0.395,0.157,LW,True
+10104,Fernando Juárez,Male,63,CM,,Platense,CDM,0.485,0.36,CM,False
+10045,Julian Günther-Schmidt,Male,63,CAM,"ST, RB",Saarbrücken,RM,0.179,0.135,ST,False
+9956,Anthony Descotte,Male,63,ST,,FC Utrecht,LW,0.267,0.223,ST,False
+10026,Alex Gilbert,Male,63,LM,"RM, CAM, LW",Middlesbrough,LW,0.332,0.158,RW,True
+10018,Mario García,Male,63,LB,,R. Racing Club,RB,0.816,0.091,LB,False
+10012,Thierry Gale,Male,63,LW,LM,SK Rapid,RW,0.305,0.299,LW,False
+9993,Alexis Fariña,Male,63,CAM,CM,Cerro Porteño,RW,0.256,0.078,LM,False
+9896,Ross Callachan,Male,63,CAM,"CM, CDM",Motherwell,CDM,0.415,0.073,CM,True
+9883,Marius Broholm,Male,63,RW,"ST, RM",Rosenborg BK,RM,0.221,0.202,LM,True
+10211,Faïz Mattoir,Male,63,LM,"RM, LW",Almere City FC,RW,0.272,0.213,RM,False
+9775,Mattéo Ahlinvi,Male,63,CDM,"CM, RW",Västerås SK,CM,0.485,0.273,CDM,True
+10139,Tihomir Kostadinov,Male,63,CAM,ST,Piast Gliwice,LM,0.268,0.121,LW,False
+10228,Marcus Johansen Mehnert,Male,63,RW,"ST, RM",Strømsgodset IF,ST,0.549,0.16,RW,True
+10288,Thomas O'Connor,Male,63,CB,"CDM, CM",Wrexham,LB,0.422,0.051,CDM,False
+15658,Elene Viles,Female,63,RB,,Real Sociedad,CM,0.386,0.095,CDM,False
+15647,Paula Gutiérrez,Female,63,CDM,,RC Deportivo,RB,0.285,0.028,CM,False
+9840,David Ball,Male,63,ST,"RW, CAM",Well. Phoenix,CM,0.316,0.054,CAM,False
+10528,Wu Xinghan,Male,63,RB,LM,Shandong Taishan,RM,0.327,0.149,LM,False
+10517,Jonny Williams,Male,63,LM,"CAM, CM, LW",Gillingham,CAM,0.232,0.145,LM,True
+10479,Laurin Ulrich,Male,63,CM,"CAM, LM",SSV Ulm 1846,CAM,0.554,0.221,CM,True
+10440,Oliver Strunz,Male,63,RM,"CAM, LM, RW",SCR Altach,ST,0.774,0.024,RW,False
+10433,Casper Staring,Male,63,CDM,CM,NAC Breda,CB,0.47,0.335,CDM,False
+10418,Bipin Singh,Male,63,LM,"LW, RW",Mumbai City FC,RW,0.286,0.23,RM,True
+10383,Diego Sánchez,Male,63,CB,LB,R. Sporting,LB,0.838,0.034,CB,True
+10363,Thiago,Male,63,LM,"RM, LW",Puszcza,RM,0.273,0.17,LM,True
+10353,Sebastián Ramírez,Male,63,RW,"RM, ST",Huracán,RM,0.339,0.227,RW,True
+10347,Nelson Quiñónes,Male,63,LM,"RM, LW",Houston Dynamo,LW,0.291,0.208,RW,True
+10323,David Philipp,Male,63,ST,CAM,1860 München,CAM,0.411,0.071,RW,True
+10310,Pacheco,Male,63,CAM,"CM, RM",Albacete BP,CM,0.448,0.162,CAM,True
+9872,Frazer Blake-Tracy,Male,63,CB,LB,Mansfield Town,LB,0.511,0.237,CB,True
+10736,Martin Ens,Male,62,CB,CDM,SC Paderborn 07,CDM,0.522,0.281,CB,True
+10740,Connor Evans,Male,62,CM,"RM, LM",MK Dons,CAM,0.282,0.237,CM,False
+10543,Dennis Adeniran,Male,62,CM,CDM,St. Mirren,CDM,0.624,0.244,CM,True
+11010,Elliot Newby,Male,62,LB,RB,Barrow,RB,0.568,0.124,RM,True
+11008,Amine Naïfi,Male,62,ST,CAM,Saarbrücken,LW,0.331,0.013,LM,False
+10668,Noah Chilvers,Male,62,CM,"CAM, LM",Ross County,RM,0.181,0.127,LM,False
+10994,Mo Jae Hyeon,Male,62,RM,"CM, RW",Gimcheon Sangmu,LW,0.33,0.149,LM,False
+10952,Eros Maddy,Male,62,RM,"ST, RW",AJ Auxerre,LW,0.35,0.198,LM,False
+10943,Beryly Lubala,Male,62,ST,"LM, LW",Wycombe,LM,0.313,0.047,RM,True
+10917,Michael Lang,Male,62,RB,,Grazer AK,CDM,0.416,0.111,CM,False
+10911,Roy Kuijpers,Male,62,RM,"LM, ST, RW",NAC Breda,LM,0.275,0.223,LW,True
+10898,Lennart Koerdt,Male,62,CAM,"CM, ST",VfL Bochum 1848,CM,0.455,0.325,CAM,True
+10894,Liam Kinsella,Male,62,CM,,Cheltenham Town,CDM,0.503,0.357,CM,False
+10887,Kim Han Gil,Male,62,RM,"LM, RW",GwangJu FC,LM,0.292,0.142,LW,True
+10852,Dominic Jefferies,Male,62,CM,"LM, CDM",Lincoln City,RB,0.303,0.089,RM,False
+10827,Hong Si Hoo,Male,62,RW,"RB, ST, RM",Incheon United,LM,0.35,0.157,LW,False
+10797,Tyrese Hall,Male,62,CDM,CM,Spurs,CM,0.427,0.366,CDM,True
+10772,Tidiam Gomis,Male,62,LM,LW,SM Caen,LW,0.424,0.208,RW,True
+10756,Melkamu Frauendorf,Male,62,RM,"CAM, RW",Hannover 96 II,LW,0.293,0.239,RW,False
+10749,Diego Ferraresso,Male,62,LB,RB,FC Gloria Buzău,RB,0.709,0.106,LB,True
+11011,Oumar Ngom,Male,62,CM,CDM,Pau FC,CDM,0.696,0.17,CM,True
+11012,Aurélien Nguiamba,Male,62,CM,CDM,Jagiellonia,CDM,0.598,0.27,CM,True
+11017,Charly Nouck,Male,62,LW,"RW, LM",Viborg FF,RW,0.38,0.308,LW,True
+11231,Levin Winkler,Male,62,CM,,FC Luzern,CDM,0.502,0.326,CM,False
+10569,Matías Almeida,Male,62,ST,,Olimpia,LW,0.266,0.11,LM,False
+10580,Eugene Ansah,Male,62,ST,,FC Dallas,RM,0.339,0.09,LM,False
+10616,Tim Björkström,Male,62,CB,,Fredrikstad FK,RB,0.357,0.335,CB,False
+10625,Zach Booth,Male,62,RW,"LW, CAM, RM",Leicester City,CAM,0.272,0.132,LM,True
+10628,Subhasish Bose,Male,62,CB,LB,Mohun Bagan SG,LB,0.591,0.202,CB,True
+10660,Erick Cano,Male,62,LW,"RW, LM",Universitario,LM,0.351,0.164,RW,True
+10667,Ellis Chapman,Male,62,CAM,,Sligo Rovers,CM,0.312,0.21,CAM,False
+11228,Harvey White,Male,62,CDM,"CM, LB",Stevenage,CM,0.33,0.154,LB,True
+11077,Adam Radwański,Male,62,CAM,"RM, LB",Zagłębie Lubin,RM,0.233,0.204,CAM,True
+11202,Pau Víctor,Male,62,ST,CAM,FC Barcelona,CAM,0.292,0.048,CM,True
+11184,Sebastian Tounekti,Male,62,LM,LW,FK Haugesund,LW,0.358,0.261,LM,True
+11168,Clayton Taylor,Male,62,LM,LW,Newcastle Jets,LW,0.305,0.241,LM,True
+11120,Lucas Sanseviero,Male,62,RW,RM,Danubio,LW,0.377,0.351,RW,False
+11111,Sebastian Rudol,Male,62,CB,,Motor Lublin,RB,0.56,0.206,CB,False
+11092,Ioan-Călin Revenco,Male,62,RB,,Puszcza,CDM,0.365,0.236,RB,False
+11089,Oskar Repka,Male,62,CDM,CB,GKS Katowice,CB,0.427,0.302,CDM,True
+11007,Shuma Nagamatsu,Male,62,CAM,,Korona Kielce,RW,0.231,0.156,LM,False
+15675,Nerea Carmona,Female,61,CB,,Levante Badalona,CDM,0.532,0.281,CB,False
+11714,Dayle Rooney,Male,61,LM,LW,Bohemians,RM,0.265,0.262,LM,False
+11638,Tsiki Ntsabeleng,Male,61,CM,,FC Dallas,LM,0.217,0.099,RM,False
+11520,Luka Jurak,Male,61,CM,CAM,Hajduk Split,LB,0.272,0.081,LM,False
+11531,Brandon Kavanagh,Male,61,RM,"CAM, RW",St. Pats,RW,0.275,0.218,RM,True
+11559,George Lapslie,Male,61,CAM,CM,Gillingham,CM,0.415,0.255,CAM,True
+11562,Darragh Leahy,Male,61,CB,LB,Waterford,LB,0.852,0.019,LM,True
+11582,Andrei Mărginean,Male,61,CM,"CDM, CAM",FC Dinamo 1948,CAM,0.327,0.296,CM,True
+11593,Derek Mazou-Sacko,Male,61,CM,CDM,Rodez AF,CDM,0.47,0.336,CM,True
+11614,Danilo Mitrović,Male,61,CB,RB,Blau-Weiss Linz,RB,0.57,0.061,CDM,True
+11650,Bernardo,Male,61,LM,"RM, LW",Macarthur FC,RW,0.385,0.113,RM,False
+11499,Hu Jinghang,Male,61,RM,"ST, RW",Qingdao Hainiu,ST,0.445,0.085,LM,True
+11653,Brandur H. Olsen,Male,61,CM,,Fredrikstad FK,CAM,0.492,0.292,CM,False
+11656,Salah-Eddine Oulad M'Hand,Male,61,CM,CAM,Arsenal,CAM,0.38,0.355,CM,True
+11661,Pablo Palacio,Male,61,RM,RW,Palestino,LM,0.293,0.225,LW,False
+11703,Will Richmond,Male,61,LM,LW,SJ Earthquakes,LW,0.363,0.18,RW,True
+11709,Raúl Rocabado,Male,61,CAM,"LM, LW",Universitario,CM,0.486,0.152,CAM,False
+11740,Laorent Shabani,Male,61,LW,LM,IFK Norrköping,RM,0.358,0.074,LM,False
+11778,Ross Tierney,Male,61,CAM,CM,Bohemians,CM,0.551,0.159,CAM,True
+11518,Patrick Jones,Male,61,LM,"RM, LW",Exeter City,LW,0.275,0.24,RM,True
+11577,Kamil Lukoszek,Male,61,LM,LW,Górnik Zabrze,RW,0.313,0.099,RM,False
+11471,Daniel Gore,Male,61,CM,CAM,Man Utd,CAM,0.432,0.311,CM,True
+11370,Lewis Cass,Male,61,CB,RB,Grimsby Town,RB,0.432,0.332,CB,True
+11301,Maleace Asamoah,Male,61,RM,"ST, LM, RW",Wigan Athletic,LW,0.26,0.212,RW,False
+11312,Ollie Banks,Male,61,CM,"CDM, CAM",Chesterfield,CDM,0.422,0.324,CM,True
+11462,Natan Girma,Male,61,ST,,Reggiana,CM,0.625,0.027,CAM,False
+11331,Parfait Bizoza,Male,61,CM,CDM,FK Haugesund,CDM,0.581,0.07,CB,True
+11341,Théo Bouchlarhem,Male,61,LM,"RM, LW",FC Sion,CAM,0.43,0.152,CM,False
+11347,Mario Bratu,Male,61,RW,"ST, RM",FC Petrolul,RM,0.307,0.299,RW,True
+11353,Charlie Brown,Male,61,RM,"ST, RW",Morecambe,LM,0.227,0.2,RW,False
+11367,Cao Yongjing,Male,61,RM,"ST, LM, RW",Beijing FC,RB,0.25,0.178,RM,False
+11320,Frederic Baum,Male,61,CDM,,Aleman. Aachen,CB,0.442,0.074,LB,False
+11377,Luigi Cherubini,Male,61,LM,"CM, LW",Carrarese Calcio,CAM,0.4,0.111,RW,False
+11405,De Erjiaduo,Male,61,ST,"RM, CAM",Shandong Taishan,LM,0.273,0.018,CAM,False
+11407,Jonathan Dean,Male,61,LB,LM,Chicago Fire FC,RB,0.649,0.077,LB,False
+11436,Noam Emeran,Male,61,LM,"RM, LW",FC Groningen,RW,0.336,0.179,RM,False
+11450,Tyrese Francois,Male,61,CM,CDM,Wigan Athletic,CDM,0.485,0.336,CM,True
+11452,Eugene Frimpong,Male,61,CM,CAM,R. Valladolid CF,CDM,0.415,0.372,CM,False
+11393,Dara Costelloe,Male,61,RM,"ST, RB, RW",Accrington,LM,0.278,0.211,LW,False
+12218,Felix Paschke,Male,60,CM,CAM,B. Dortmund II,CAM,0.432,0.382,CM,True
+12115,JJ Lunney,Male,60,CM,CDM,Shelbourne,CDM,0.595,0.215,CM,True
+12119,Lewis Macari,Male,60,CB,RB,Notts County,RB,0.718,0.1,CB,True
+12127,João Peglow,Male,60,LW,LM,Radomiak Radom,RW,0.314,0.298,LW,False
+12199,Oh In Pyo,Male,60,RM,"RB, RW",Gimcheon Sangmu,RW,0.288,0.249,RM,True
+12203,Nils Ortel,Male,60,LB,RB,Unterhaching,CB,0.664,0.047,RB,False
+12310,Dominik Szala,Male,60,RB,CB,Górnik Zabrze,CB,0.403,0.313,RB,True
+12226,Jakob V. Persson,Male,60,RB,CB,IK Sirius,CB,0.583,0.14,RB,True
+12228,Diogo Monteiro,Male,60,CB,,Leeds United,CDM,0.517,0.291,CB,False
+12286,Shin Chang Moo,Male,60,LM,"ST, LW",GwangJu FC,CAM,0.397,0.042,CM,False
+12311,Joel Tabiner,Male,60,CM,CAM,Crewe Alexandra,CAM,0.465,0.145,CM,True
+12341,Arkadiusz Woźniak,Male,60,CM,"ST, CAM",Zagłębie Lubin,RB,0.191,0.062,RM,False
+12097,Dave Kwakman,Male,60,CM,"CDM, CB",AZ,CDM,0.346,0.329,CM,True
+12101,Kian Leavy,Male,60,CAM,"CM, RM",St. Pats,CM,0.333,0.284,CAM,True
+11903,Edvin Becirovic,Male,60,LM,"RM, LW",GAIS,LW,0.256,0.149,RW,True
+12021,Justin Haak,Male,60,CB,"CDM, CM",New York City FC,CDM,0.718,0.035,CM,True
+11932,Milton Cantero,Male,60,CM,,Racing Club,CAM,0.335,0.327,CM,False
+11851,Gabriel Aguayo,Male,60,RM,RW,Cerro Porteño,RW,0.339,0.252,RM,True
+12020,Michał Gurgul,Male,60,CB,LB,Lech Poznań,CDM,0.364,0.196,LB,False
+11904,Yassin Belkhdim,Male,60,CM,,Angers SCO,CDM,0.846,0.069,CM,False
+11926,Jens Buss,Male,60,LB,RB,Cobresal,RB,0.663,0.066,CB,True
+11864,Abdullah Al Joui,Male,60,LM,"RM, LW",Al Shabab,LW,0.334,0.224,LM,True
+11947,Mika Clausen,Male,60,CAM,"CM, RW",FC Erzgebirge Aue,CM,0.39,0.361,CAM,True
+11953,Ali Coote,Male,60,CAM,"RM, LM",Shelbourne,LM,0.279,0.086,RW,True
+12000,Feng Zhuoyi,Male,60,CM,CDM,Rongcheng FC,CDM,0.535,0.131,CM,True
+12013,Jason Gnakpa,Male,60,CDM,CB,Yverdon Sport FC,CB,0.652,0.082,CDM,True
+12608,Niall Morahan,Male,59,CM,CDM,Sligo Rovers,CDM,0.418,0.411,CM,True
+12506,Jack Henry-Francis,Male,59,CDM,CM,Sligo Rovers,CM,0.444,0.405,CDM,True
+12605,Tomasz Mokwa,Male,59,LB,RB,Piast Gliwice,RB,0.618,0.092,LB,True
+12597,Tony Menzel,Male,59,RW,"CAM, RM",Dynamo Dresden,LM,0.285,0.122,LW,False
+12593,Evans Maurin,Male,59,ST,,GC Zürich,LW,0.27,0.093,RW,False
+12588,John Martin,Male,59,ST,RW,Shelbourne,CAM,0.324,0.146,RW,False
+12577,Kacper Lukasiak,Male,59,CAM,CM,Pogoń Szczecin,LM,0.228,0.167,LW,False
+12572,Liu Zhurun,Male,59,LM,"ST, CM, LW",Shanghai Port FC,ST,0.366,0.096,RW,True
+12510,Hallam Hope,Male,59,ST,LM,Morecambe,RM,0.274,0.187,RW,False
+12509,Albert Hofman,Male,59,ST,RW,SC Oțelul Galați,RM,0.3,0.017,RW,False
+12626,Ryan O'Kane,Male,59,LM,"RM, LW",Dundalk,RW,0.373,0.18,LW,False
+12478,Edward Francis,Male,59,CM,CDM,Exeter City,CDM,0.568,0.276,CM,True
+12477,Harry Forster,Male,59,LB,LM,Crawley Town,RM,0.461,0.02,RW,False
+12464,Fang Hao,Male,59,RW,"RM, LM",Beijing FC,CAM,0.331,0.142,RW,False
+12455,Stephen Duke-McKenna,Male,59,CAM,CM,Harrogate Town,RB,0.283,0.06,RM,False
+12428,Choi Woo Jin,Male,59,LM,"LB, LW",Incheon United,LB,0.404,0.13,LW,True
+12411,Nathan Butler-Oyedeji,Male,59,ST,,Arsenal,LW,0.273,0.124,RW,False
+12391,James Ball,Male,59,CM,CAM,AFC Wimbledon,CDM,0.355,0.308,CM,False
+12379,Haitham Asiri,Male,59,LM,"RM, LW",Al Qadisiyah,RW,0.341,0.19,RM,False
+12649,Patryk Paryzek,Male,59,ST,RW,Pogoń Szczecin,CAM,0.407,0.194,ST,False
+12619,Halicharan Narzary,Male,59,LM,LW,Bengaluru FC,LW,0.371,0.267,LM,True
+12528,Mylian Jimenez,Male,59,CDM,CM,AaB,CM,0.565,0.227,CDM,True
+12710,Răzvan Tănasă,Male,59,LW,LM,SC Oțelul Galați,RM,0.264,0.126,CAM,False
+12731,Wang Jianming,Male,59,RM,"RB, CDM, RW",Qingdao Hainiu,RB,0.752,0.021,LB,True
+12737,Corey Whitely,Male,59,LM,LW,Bromley FC,RM,0.306,0.238,LM,False
+12965,Montell Ndikom,Male,58,CAM,CM,Hannover 96,RW,0.278,0.159,LW,False
+12902,Kim Seung Sub,Male,58,LW,"ST, LM",Gimcheon Sangmu,RM,0.402,0.109,LM,False
+12931,Harvey Macadam,Male,58,CM,"RM, CDM",Morecambe,CDM,0.386,0.253,CM,True
+13072,Louis Zabala,Male,58,RB,LB,Brisbane Roar,CM,0.418,0.136,CDM,False
+13063,Xu Dong,Male,58,LB,CB,Qingdao Hainiu,RB,0.491,0.075,CB,False
+13046,Mathis Touho,Male,58,LM,LW,Amiens SC,RW,0.409,0.123,LW,False
+13036,Matei Tănasă,Male,58,LW,"RW, LM",Politehnica Iași,CAM,0.417,0.239,LW,False
+13016,Sandro Schendl,Male,58,RM,RW,TSV Hartberg,RB,0.187,0.184,RM,False
+13014,Nicholas Scardina,Male,58,LM,LW,Charlotte FC,RW,0.338,0.223,RM,False
+12980,Lewis Orford,Male,58,CDM,CM,West Ham,CM,0.621,0.218,CDM,True
+12906,Gideon Kodua,Male,58,RM,"RB, RW",West Ham,LW,0.27,0.229,RW,False
+12905,Sebastian Koch,Male,58,CAM,,Sønderjyske,LM,0.273,0.02,RM,False
+13061,Max Woltman,Male,58,CAM,"LM, ST",Oxford United,ST,0.342,0.109,RW,True
+12893,Lucas Kåhed,Male,58,CM,,IFK Göteborg,CAM,0.355,0.181,CM,False
+12774,Ahmed Ashraf,Male,58,RM,"LM, RW",Al Taawoun,LM,0.439,0.165,LW,True
+12765,Marwan Al Sahafi,Male,58,RM,"RB, RW",K. Beerschot VA,LW,0.25,0.175,LM,False
+12869,Berke Gürbüz,Male,58,LM,LW,Gaziantep,CAM,0.346,0.216,LM,False
+12767,Abdulmalek Al Shammari,Male,58,LB,LM,Al Orobah,LM,0.416,0.261,LB,True
+12770,Luca Andronache,Male,58,ST,RW,SC Oțelul Galați,LW,0.224,0.091,RW,False
+12922,Jakub Lis,Male,58,CDM,,Pogoń Szczecin,RB,0.531,0.177,CDM,False
+12812,Sidiki Chérif,Male,58,LM,"RM, LW",Angers SCO,RW,0.386,0.164,LW,False
+12847,Shane Farrell,Male,58,RM,"CAM, RB, RW",Drogheda United,CM,0.27,0.088,CAM,False
+12838,Sam Durrant,Male,58,LM,"CAM, LW",Dundalk,RW,0.254,0.206,LM,False
+12777,Alex Badolato,Male,58,ST,,WS Wanderers,CAM,0.347,0.176,ST,False
+13213,Liu Yixin,Male,57,LB,CB,Henan FC,CB,0.375,0.114,RB,True
+13198,Brandon Khela,Male,57,CAM,CM,Birmingham City,CM,0.594,0.212,CAM,True
+13327,Sam Woods,Male,57,CDM,CB,Bromley FC,CB,0.419,0.381,CDM,True
+13321,Wang Yu,Male,57,CDM,CM,Changchun Yatai,CM,0.639,0.216,CDM,True
+13265,Stefan Radosavljevic,Male,57,LM,"ST, CAM, LW",Sligo Rovers,ST,0.708,0.046,CAM,True
+13248,Emir Ortakaya,Male,57,CB,,KVC Westerlo,CDM,0.567,0.188,CB,False
+13168,Tyler Hall,Male,57,CB,CDM,Inter Miami CF,CDM,0.688,0.116,CB,True
+13192,Jung Han Min,Male,57,LM,"RM, LW",Gangwon FC,RW,0.439,0.123,LW,False
+13185,Alexandru Irimia,Male,57,CM,,FC Dinamo 1948,CAM,0.459,0.386,CM,False
+13139,Romelle Donovan,Male,57,RM,RW,Birmingham City,RW,0.347,0.197,RM,True
+13125,Fin Conchie,Male,57,CM,CDM,Well. Phoenix,CDM,0.45,0.4,CM,True
+13109,Valentin Borcea,Male,57,CAM,CM,UTA Arad,CM,0.5,0.221,CAM,True
+13086,Hamza Yiğit Akman,Male,57,CM,,Sønderjyske,CAM,0.569,0.096,LM,False
+13084,Jeremy Agbonifo,Male,57,LW,LM,BK Häcken,RW,0.319,0.244,LW,False
+13370,Shawn Blum,Male,56,RW,"LW, CAM, RM",Kaiserslautern,ST,0.405,0.188,LW,False
+13374,Keanu Brandt,Male,56,LM,"CDM, LW",Hannover 96 II,RB,0.367,0.036,CM,False
+13382,Carmine Chiappetta,Male,56,LM,LW,FC Winterthur,RW,0.402,0.099,LW,False
+13397,Nouri El Harmazi,Male,56,CAM,CM,RKC Waalwijk,CM,0.564,0.192,CAM,True
+13404,Charlie Finney,Male,56,LB,CM,Crewe Alexandra,CM,0.503,0.117,CDM,True
+13433,Sander Håvik Innvær,Male,56,RM,RW,FK Haugesund,RW,0.317,0.224,LW,True
+13425,Alex Henderson,Male,56,CAM,"CM, RM",Accrington,CM,0.446,0.184,CAM,True
+13436,Tim Janisch,Male,56,RM,RW,1. FC Nürnberg,RW,0.435,0.144,LW,True
+13480,Hazem Mohammed,Male,56,RM,"CAM, RW",Al Ain FC,LM,0.246,0.238,RM,False
+13444,Dara Keane,Male,56,CDM,CM,Dundalk,CM,0.405,0.295,CDM,True
+13513,Ruan Yang,Male,56,RM,RW,SZ Peng City,LM,0.291,0.169,LW,False
+13488,Maurice Nugent,Male,56,CDM,CB,Galway United,CB,0.644,0.119,CDM,True
+13507,Ramhlunchhunga Ramhlunchhunga,Male,56,LM,"RM, LW",Hyderabad FC,RM,0.243,0.185,LM,True
+13479,Martin Miller,Male,56,RB,LM,Bohemians,CM,0.363,0.045,CAM,False
+13445,Jack Keaney,Male,56,CB,CDM,Drogheda United,CDM,0.405,0.351,CB,True
+13467,Liu Yue,Male,56,LM,"RM, CM, LW",Wuhan Three Towns,CAM,0.272,0.211,RM,False
+13477,Aaron McNally,Male,56,LB,"RM, RB",Drogheda United,RB,0.477,0.075,RM,True
+13709,Jithin Subran,Male,55,LM,LW,NorthEast United,RM,0.332,0.186,RW,False
+13695,Darren Robinson,Male,55,CM,CDM,Derby County,CDM,0.689,0.16,CM,True
+13690,Ben Radcliffe,Male,55,CM,CB,Derby County,CDM,0.689,0.148,CM,False
+13703,Alex Servian,Male,55,CAM,ST,S. Ameliano,CM,0.522,0.285,CAM,False
+13666,Max Meyer,Male,55,LM,"CAM, RM, LW",Jahn Regensburg,RM,0.253,0.198,LW,True
+13653,Liu Xinyu,Male,55,RM,"LM, RW",Cangzhou FC,ST,0.271,0.147,LM,False
+13645,Lalchungnunga Lalchungnunga,Male,55,CB,"RB, LB",East Bengal,RB,0.671,0.129,CB,True
+13626,Parthib Gogoi,Male,55,RM,"ST, RW",NorthEast United,RW,0.328,0.216,RM,True
+13566,Mohammed Al Aqel,Male,55,RM,"LM, ST, RW",Al Riyadh,ST,0.532,0.073,RW,True
+13675,Adam Nhaili,Male,55,CAM,,STVV,LW,0.265,0.254,CAM,False
+13737,Omar Al Jadaani,Male,54,LM,LW,Al Ittihad,RW,0.428,0.124,RM,False
+13745,Nathan Amanatidis,Male,54,LM,LW,Sydney FC,RW,0.403,0.103,LW,False
+13747,Hugo Andersson Mella,Male,54,CAM,,IK Sirius,CM,0.419,0.371,CAM,False
+13754,Muhammed Canazlar,Male,54,CM,,TSV Hartberg,CAM,0.749,0.133,CM,False
+13790,William Kallenbach,Male,54,RM,"LM, RW",FC Erzgebirge Aue,RW,0.357,0.178,LW,True
+13837,Sumit Rathi,Male,54,CB,"LB, LM",Mohun Bagan SG,LB,0.585,0.172,CB,True
+13849,Parag Shrivas,Male,54,CB,"RB, LB",Bengaluru FC,RB,0.567,0.115,LB,True
+13864,Luis Toomey,Male,54,CAM,"LW, CM",Auckland FC,RM,0.228,0.172,LM,False
+13867,David Tufekcic,Male,54,RW,"CM, RM",Kristiansund BK,LM,0.307,0.183,LW,False
+13977,Tao Qianglong,Male,53,RM,"CM, LM, RW",Wuhan Three Towns,LW,0.254,0.092,ST,False
+13992,Deniz Zeitler,Male,53,LM,"ST, LW",FC Ingolstadt 04,RW,0.196,0.189,LM,False
+13931,Imran Khan,Male,53,LM,"CAM, RM, LW",Jamshedpur FC,CM,0.319,0.035,CDM,False
+13897,Victor Cespedes,Male,53,LM,LW,Guaraní,RW,0.364,0.105,LW,False
+13898,Choi Kang Min,Male,53,RB,RM,Ulsan Hyundai,CM,0.61,0.021,CDM,False
+13902,Jaden Dixon,Male,53,CB,RB,Stoke City,RB,0.759,0.073,CB,True
+13904,Herbert Endeley,Male,53,RM,"ST, RW",FC Dallas,RW,0.375,0.205,RM,True
+13917,He Longhai,Male,53,ST,LW,Qingdao W. Coast,RM,0.278,0.007,LM,False
+13895,Noel Caliskan,Male,53,CM,,Real Salt Lake,CDM,0.42,0.41,CM,False
+13999,Rayan Al Qahtani,Male,52,RW,"ST, RM",Damac FC,LM,0.321,0.163,RM,False
+14008,Andy Breuer,Male,52,CM,,Unterhaching,CAM,0.594,0.211,CM,False
+14042,Kwon Chang Hoon,Male,52,RW,RM,Jeonbuk Hyundai,LM,0.231,0.123,LW,False
+14066,Lewis O'Donnell,Male,52,CM,,Dundee United,CDM,0.493,0.29,CM,False
+14147,Naorem Nongdamba,Male,51,LM,"LW, CAM",Jamshedpur FC,RW,0.326,0.177,LW,False
+14163,Phalguni Singh,Male,51,CAM,RM,NorthEast United,CDM,0.287,0.027,RB,False
+14251,Zhang Tao,Male,50,RM,"RB, LB, RW",Wuhan Three Towns,RB,0.611,0.031,LB,True
+14252,Zhang Hui,Male,50,LB,LM,Wuhan Three Towns,RM,0.283,0.056,RB,False
+14270,Kim Min Sub,Male,49,CM,,Daegu FC,CAM,0.654,0.143,CM,False
+14342,Wei Feng,Male,47,RB,,Changchun Yatai,ST,0.19,0.152,RB,False

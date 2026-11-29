@@ -1,0 +1,73 @@
+train (12590, 41), test (3148, 41)
+[Majority] loaded from cache
+[LogReg] loaded from cache
+[kNN] loaded from cache
+[DecisionTree] loaded from cache
+[RandomForest] loaded from cache
+[SVM] loaded from cache
+[HistGB] loaded from cache
+              cv_f1_mean  cv_f1_std  cv_acc_mean  train_f1  test_macro_f1  test_accuracy  test_balanced_accuracy  test_top2_accuracy  test_roc_auc_ovr
+model                                                                                                                                                 
+Majority           0.031      0.000        0.202     0.031          0.031          0.202                   0.091               0.356             0.500
+LogReg             0.564      0.011        0.691     0.585          0.576          0.706                   0.592               0.850             0.951
+kNN                0.511      0.011        0.664     1.000          0.533          0.685                   0.531               0.827             0.904
+DecisionTree       0.482      0.010        0.594     0.629          0.483          0.604                   0.492               0.758             0.861
+RandomForest       0.563      0.009        0.700     0.996          0.566          0.713                   0.573               0.854             0.945
+SVM                0.579      0.009        0.702     0.657          0.576          0.704                   0.586               0.858             0.927
+HistGB             0.567      0.008        0.695     0.788          0.577          0.711                   0.586               0.849             0.946
+best params:
+model
+Majority                                                       {}
+LogReg                     {"C": 100, "class_weight": "balanced"}
+kNN                    {"n_neighbors": 15, "weights": "distance"}
+DecisionTree    {"ccp_alpha": 0.0005, "class_weight": "balance...
+RandomForest    {"n_estimators": 500, "min_samples_leaf": 1, "...
+SVM             {"C": 30, "class_weight": "balanced", "gamma":...
+HistGB          {"min_samples_leaf": 20, "max_leaf_nodes": 31,...
+Random Forest OOB accuracy: 0.698 (test accuracy 0.713)
+class weighting (best CV macro-F1):
+ class_weight   None  balanced  balanced_subsample
+model                                            
+DecisionTree  0.478     0.482                 NaN
+HistGB        0.560     0.567                 NaN
+LogReg        0.563     0.564                 NaN
+RandomForest  0.542     0.563               0.558
+SVM           0.568     0.579                 NaN
+saved results/figures/clf_01_classical_model_comparison.png
+saved results/figures/clf_02_decision_tree_top_levels.png
+saved results/figures/clf_03_decision_tree_choices.png
+      hyperparameter    value  best_cv_f1  cv_f1_std  train_f1_of_that_config
+0          criterion  entropy       0.474      0.009                    0.654
+1          criterion     gini       0.482      0.010                    0.658
+2          max_depth        4       0.329      0.013                    0.336
+3          max_depth        6       0.429      0.006                    0.463
+4          max_depth        8       0.461      0.009                    0.538
+5          max_depth       10       0.479      0.016                    0.587
+6          max_depth       12       0.477      0.010                    0.618
+7          max_depth       15       0.480      0.012                    0.645
+8          max_depth     None       0.482      0.010                    0.658
+9   min_samples_leaf        1       0.478      0.011                    0.683
+10  min_samples_leaf        5       0.482      0.010                    0.658
+11  min_samples_leaf       10       0.477      0.011                    0.617
+12  min_samples_leaf       20       0.474      0.009                    0.581
+13  min_samples_leaf       50       0.460      0.011                    0.520
+14         ccp_alpha      0.0       0.478      0.013                    0.651
+15         ccp_alpha   0.0005       0.482      0.010                    0.658
+16         ccp_alpha    0.001       0.474      0.009                    0.654
+17         ccp_alpha    0.002       0.463      0.014                    0.593
+best classical model by 5-fold CV macro-F1: SVM  (test report below)
+              precision    recall  f1-score   support
+          CB      0.941     0.879     0.909       637
+          LB      0.830     0.805     0.817       267
+          RB      0.719     0.875     0.790       281
+         CDM      0.677     0.734     0.704       289
+          CM      0.738     0.729     0.733       428
+         CAM      0.500     0.590     0.541       205
+          LM      0.344     0.256     0.294       207
+          RM      0.279     0.198     0.232       192
+          LW      0.148     0.289     0.196        76
+          RW      0.196     0.235     0.213        81
+          ST      0.952     0.860     0.904       485
+    accuracy                          0.704      3148
+   macro avg      0.575     0.586     0.576      3148
+weighted avg      0.715     0.704     0.706      3148

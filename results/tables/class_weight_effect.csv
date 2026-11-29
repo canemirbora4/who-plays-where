@@ -1,0 +1,12 @@
+model,class_weight,best_cv_f1
+LogReg,balanced,0.5637879623564329
+LogReg,None,0.5629076441533318
+DecisionTree,balanced,0.4818223450862934
+DecisionTree,None,0.477883388980515
+RandomForest,balanced,0.5626260514227716
+RandomForest,balanced_subsample,0.5576473369707313
+RandomForest,None,0.542107081730668
+SVM,balanced,0.5792899103819595
+SVM,None,0.567831124088037
+HistGB,balanced,0.5671744885029693
+HistGB,None,0.5596354923839975

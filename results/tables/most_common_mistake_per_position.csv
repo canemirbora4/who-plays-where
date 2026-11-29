@@ -1,0 +1,12 @@
+position,recall_pct,most_common_mistake,pct
+CB,88.2,RB,4.7
+LB,82.0,RB,10.1
+RB,91.5,CDM,2.8
+CDM,75.8,CM,13.8
+CM,71.3,CDM,16.4
+CAM,59.5,CM,13.7
+LM,23.2,LW,20.3
+RM,23.4,RW,19.3
+LW,31.6,LM,21.1
+RW,38.3,RM,16.0
+ST,86.8,LW,4.1

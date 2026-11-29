@@ -1,0 +1,48 @@
+search time: 184s
+   label  n_layers  width  dropout      lr  weight_decay class_weight  label_smoothing  cv_f1_mean  cv_f1_std  cv_acc_mean  mean_best_epoch
+0  cfg08         2    256      0.3  0.0010        0.0010     balanced              0.1      0.5810     0.0124       0.7010             31.0
+1  cfg20         2    512      0.3  0.0010        0.0010     balanced              0.1      0.5795     0.0137       0.7029             30.2
+2  cfg21         3    512      0.3  0.0010        0.0001     balanced              0.0      0.5767     0.0112       0.6990             33.8
+3  cfg10         2    256      0.1  0.0010        0.0010          NaN              0.0      0.5752     0.0146       0.7160             23.4
+4  cfg12         3    512      0.5  0.0010        0.0010     balanced              0.1      0.5751     0.0066       0.7007             33.0
+5  cfg17         2    128      0.1  0.0003        0.0010     balanced              0.1      0.5733     0.0095       0.6950             43.0
+6  cfg07         2    512      0.3  0.0010        0.0001     balanced              0.0      0.5718     0.0153       0.6976             21.6
+7  cfg02         2    256      0.1  0.0003        0.0001          NaN              0.1      0.5718     0.0082       0.7269             40.0
+8  cfg19         2    512      0.1  0.0003        0.0010     balanced              0.1      0.5716     0.0110       0.6944             23.8
+9  cfg11         4    256      0.1  0.0003        0.0001     balanced              0.0      0.5668     0.0065       0.6936             23.4
+best configuration: MLPConfig(n_layers=2, width=256, dropout=np.float64(0.3), batchnorm=True, lr=np.float64(0.001), weight_decay=np.float64(0.001), class_weight='balanced', label_smoothing=np.float64(0.1), batch_size=256, max_epochs=200, patience=20, restore_best=True, val_fraction=np.float64(0.15)) 
+hidden sizes: [256, 128]
+                                 label  cv_f1_mean  cv_f1_std  cv_acc_mean  delta_f1  p_corrected
+0                         best (cfg08)      0.5810     0.0124       0.7010    0.0000          NaN
+1                      without dropout      0.5720     0.0119       0.6979   -0.0091       0.1184
+2                    without BatchNorm      0.5770     0.0127       0.7006   -0.0041       0.4313
+3                 without weight decay      0.5837     0.0175       0.7022    0.0027       0.6073
+4              without label smoothing      0.5758     0.0108       0.6955   -0.0053       0.2998
+5                  class_weight = None      0.5655     0.0151       0.7276   -0.0155       0.0765
+6                       1 hidden layer      0.5709     0.0093       0.6919   -0.0101       0.1526
+7  without early stopping (200 epochs)      0.5801     0.0127       0.7017   -0.0010       0.8705
+8             no regularisation at all      0.5719     0.0111       0.6937   -0.0092       0.3083
+note: the 'best' row is the maximum of 24 configurations on these same folds, so every variant is compared against an optimistically selected score.
+parameters per network: 45,835
+   seed  best_epoch  accuracy  macro_f1  balanced_accuracy  macro_precision  macro_recall  top2_accuracy  top3_accuracy  roc_auc_ovr  train_f1  train_acc
+0     0          28    0.7090    0.5820             0.5998           0.5829        0.5998         0.8567         0.9184       0.9498    0.6410     0.7427
+1     1          23    0.7052    0.5795             0.5974           0.5812        0.5974         0.8558         0.9212       0.9517    0.6325     0.7359
+2     2          44    0.7122    0.5863             0.6033           0.5865        0.6033         0.8558         0.9155       0.9487    0.6688     0.7588
+3     3          24    0.7062    0.5846             0.5981           0.5849        0.5981         0.8577         0.9171       0.9491    0.6444     0.7425
+4     4          24    0.7135    0.5909             0.6058           0.5898        0.6058         0.8615         0.9206       0.9508    0.6358     0.7399
+   fold  single_f1  single_acc  single_bal_acc  ens_f1  ens_acc  ens_bal_acc
+0     0     0.5679      0.6957          0.5844  0.5741   0.7014       0.5900
+1     1     0.5660      0.6870          0.5820  0.5690   0.6918       0.5832
+2     2     0.5851      0.7054          0.6000  0.5957   0.7137       0.6096
+3     3     0.5933      0.7117          0.6066  0.6017   0.7196       0.6139
+4     4     0.5779      0.6987          0.5919  0.5852   0.7029       0.5997
+CV macro-F1 · single network (mean of 5 seeds) 0.5781 ± 0.0103 · 5-seed ensemble 0.5851 ± 0.0124 · (seed 0 alone, from the search: 0.5810)
+                               cv_f1_mean  cv_f1_std  train_f1  test_macro_f1  test_macro_f1_std  test_accuracy  test_top2_accuracy  test_roc_auc_ovr
+model                                                                                                                                                
+MLP (single, mean of 5 seeds)      0.5781     0.0103    0.6445         0.5847             0.0044         0.7092              0.8575            0.9500
+MLP (5-seed ensemble)              0.5851     0.0124    0.6491         0.5940                NaN         0.7157              0.8593            0.9521
+saved results/figures/dl_01_training_curves.png
+saved results/figures/dl_02_overfitting_demo.png
+overfitting demo: val loss minimum at epoch 13; final train acc 0.819 vs val acc 0.694
+saved results/figures/dl_03_ablation.png
+embedding shape: (15738, 128)

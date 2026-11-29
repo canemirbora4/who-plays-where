@@ -1,0 +1,89 @@
+saved results/figures/reg_01_ovr_histogram.png
+[A] Mean baseline  test R2=-0.0002 RMSE=6.951
+[A] Linear         test R2=0.9044 RMSE=2.149
+[A] Ridge          test R2=0.9043 RMSE=2.150
+[A] Lasso          test R2=0.9042 RMSE=2.151
+[A] DecisionTree   test R2=0.9397 RMSE=1.706
+[A] RandomForest   test R2=0.9789 RMSE=1.009
+[A] HistGB         test R2=0.9837 RMSE=0.887
+[B] Mean baseline  test R2=-0.0002 RMSE=6.951
+[B] Linear         test R2=0.9251 RMSE=1.903
+[B] Ridge          test R2=0.9250 RMSE=1.904
+[B] Lasso          test R2=0.9250 RMSE=1.904
+[B] DecisionTree   test R2=0.9392 RMSE=1.713
+[B] RandomForest   test R2=0.9799 RMSE=0.985
+[B] HistGB         test R2=0.9896 RMSE=0.708
+[B] Linear per position test R2=0.9978 RMSE=0.324
+                    scenario                model  cv_rmse  cv_rmse_std   cv_r2  train_rmse  test_r2  test_mae  test_rmse
+0              A: attributes        Mean baseline   6.9272       0.0961 -0.0004      6.9274  -0.0002    5.4434     6.9512
+1              A: attributes               Linear   2.1045       0.0216  0.9076      2.0961   0.9044    1.6959     2.1494
+2              A: attributes                Ridge   2.1035       0.0214  0.9077      2.0962   0.9043    1.6967     2.1499
+3              A: attributes                Lasso   2.1032       0.0220  0.9077      2.0966   0.9042    1.6973     2.1509
+4              A: attributes         DecisionTree   1.6833       0.0148  0.9409      1.0648   0.9397    1.3011     1.7064
+5              A: attributes         RandomForest   1.0179       0.0112  0.9784      0.3703   0.9789    0.7782     1.0086
+6              A: attributes               HistGB   0.8915       0.0073  0.9834      0.5302   0.9837    0.6710     0.8867
+7   B: attributes + position        Mean baseline   6.9272       0.0961 -0.0004      6.9274  -0.0002    5.4434     6.9512
+8   B: attributes + position               Linear   1.9122       0.0303  0.9237      1.9033   0.9251    1.4854     1.9026
+9   B: attributes + position                Ridge   1.9115       0.0293  0.9237      1.9035   0.9250    1.4869     1.9040
+10  B: attributes + position                Lasso   1.9111       0.0294  0.9238      1.9037   0.9250    1.4865     1.9036
+11  B: attributes + position         DecisionTree   1.6759       0.0237  0.9414      1.0659   0.9392    1.3039     1.7134
+12  B: attributes + position         RandomForest   1.0031       0.0127  0.9790      0.3640   0.9799    0.7629     0.9851
+13  B: attributes + position               HistGB   0.7338       0.0054  0.9888      0.3655   0.9896    0.5451     0.7084
+14  B: attributes + position  Linear per position   0.3248       0.0035  0.9978      0.3109   0.9978    0.2751     0.3242
+                          test_r2                               test_mae                              test_rmse                         
+scenario            A: attributes B: attributes + position A: attributes B: attributes + position A: attributes B: attributes + position
+model                                                                                                                                   
+Mean baseline              -0.000                   -0.000         5.443                    5.443         6.951                    6.951
+Linear                      0.904                    0.925         1.696                    1.485         2.149                    1.903
+Ridge                       0.904                    0.925         1.697                    1.487         2.150                    1.904
+Lasso                       0.904                    0.925         1.697                    1.487         2.151                    1.904
+DecisionTree                0.940                    0.939         1.301                    1.304         1.706                    1.713
+RandomForest                0.979                    0.980         0.778                    0.763         1.009                    0.985
+HistGB                      0.984                    0.990         0.671                    0.545         0.887                    0.708
+Linear per position           NaN                    0.998           NaN                    0.275           NaN                    0.324
+saved results/figures/reg_02_model_comparison.png
+best model per scenario (by CV RMSE): {'A': 'HistGB', 'B': 'Linear per position'}
+saved results/figures/reg_03_predicted_vs_actual.png
+                   scenario  alpha  n_coefficients  n_zeroed                                                                        zeroed
+0             A: attributes  0.003              41         5                                                       SHO, PAS, DRI, DEF, PHY
+1  B: attributes + position  0.001              52        10  Positioning, Curve, Interceptions, PAC, SHO, PAS, DRI, DEF, PHY, Position_RB
+                        Name Position  OVR  predicted  abs_error  pct_error           group
+pid                                                                                        
+6232   Brian De Keersmaecker      CDM   67      66.99       0.01       0.02   random sample
+8530           Nico Ochojski       RB   65      65.02       0.02       0.03   random sample
+14959            Eva Kouache       RB   74      73.91       0.09       0.12   random sample
+4844              Dani Ojeda       LM   69      68.84       0.16       0.24   random sample
+7014         Michaël Barreto       LM   66      66.18       0.18       0.28   random sample
+14806             CeCe Kizer       LM   76      76.36       0.36       0.47   random sample
+12136            Sean McGurk      CAM   60      60.49       0.49       0.81   random sample
+6206           Harry Cornick       ST   67      67.52       0.52       0.77   random sample
+18           Antonio Rüdiger       CB   88      86.52       1.48       1.68  largest errors
+14385            Svenja Huth       RM   85      83.53       1.47       1.73  largest errors
+26                 Neymar Jr       LW   87      85.58       1.42       1.63  largest errors
+73               John Stones       CB   85      83.58       1.42       1.67  largest errors
+14362        Mallory Swanson       LM   87      85.59       1.41       1.62  largest errors
+             n  mean_residual  share_underpredicted_by_0.5+
+OVR                                                        
+(0, 60]    534         -0.008                         0.041
+(60, 65]   801          0.002                         0.041
+(65, 70]   902         -0.020                         0.027
+(70, 75]   573         -0.005                         0.023
+(75, 80]   237         -0.027                         0.004
+(80, 85]    84          0.123                         0.131
+(85, 100]   17          0.859                         0.765
+OVR > 85: n = 17 test players, 17 under-predicted, mean residual +0.86; overall test RMSE 0.324 vs. integer-rounding floor 0.289
+          n_train  n_test  test_r2  test_mae  intercept  sum_of_weights
+position                                                               
+CB           2548     637    0.998     0.277     -0.019           1.002
+LB           1066     267    0.998     0.274      1.686           1.005
+RB           1123     281    0.998     0.265      1.494           1.008
+CDM          1158     289    0.998     0.263      0.754           1.004
+CM           1711     428    0.998     0.282     -0.579           1.010
+CAM           819     205    0.998     0.262     -0.031           1.003
+LM            828     207    0.998     0.267      0.708           1.005
+RM            769     192    0.997     0.280      0.976           1.001
+LW            307      76    0.998     0.292     -0.738           1.010
+RW            321      81    0.998     0.305     -1.056           1.017
+ST           1940     485    0.998     0.278     -0.630           1.012
+  share = 100 * coefs.clip(lower=0).div(coefs.clip(lower=0).sum(1), axis=0)   # % of the OVR formula
+saved results/figures/reg_04_recovered_ovr_formula.png

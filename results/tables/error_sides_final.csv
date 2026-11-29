@@ -1,0 +1,6 @@
+,errors,share_of_errors_pct
+"exact mirror (LB↔RB, LM↔RM, LW↔RW)",107,12.0
+other left ↔ right flip (e.g. LM→RW),97,10.8
+"same flank, different role (e.g. LM→LW)",148,16.5
+flank ↔ central,299,33.4
+central ↔ central,244,27.3

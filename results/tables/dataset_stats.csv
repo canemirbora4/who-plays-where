@@ -1,0 +1,11 @@
+,value
+players (raw),17737
+goalkeepers removed,1999
+outfield players,15738
+male,14345
+female,1393
+classes,11
+features,41
+train (80%),12590
+test (20%),3148
+missing values in features,0

@@ -1,0 +1,3 @@
+scenario,alpha,n_coefficients,n_zeroed,zeroed
+A: attributes,0.003,41,5,"SHO, PAS, DRI, DEF, PHY"
+B: attributes + position,0.001,52,10,"Positioning, Curve, Interceptions, PAC, SHO, PAS, DRI, DEF, PHY, Position_RB"
